@@ -1,0 +1,2805 @@
+year_quarter,zip,internal_industry,lease_count
+2018q1,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10001,"Construction, Engineering and Architecture",1
+2018q1,10001,Coworking and Executive Suite Companies,3
+2018q1,10001,Financial Services and Insurance,1
+2018q1,10001,Healthcare,2
+2018q1,10001,Legal Services,1
+2018q1,10001,Personal Services and Recreation,1
+2018q1,10001,Retail,2
+2018q1,10001,"Technology, Advertising, Media, and Information",2
+2018q1,10003,Coworking and Executive Suite Companies,2
+2018q1,10003,Financial Services and Insurance,1
+2018q1,10003,Retail,1
+2018q1,10003,"Technology, Advertising, Media, and Information",3
+2018q1,10004,Legal Services,2
+2018q1,10004,"Technology, Advertising, Media, and Information",1
+2018q1,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q1,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2018q1,10005,Legal Services,1
+2018q1,10006,"Technology, Advertising, Media, and Information",1
+2018q1,10007,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q1,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10007,Education,1
+2018q1,10007,"Technology, Advertising, Media, and Information",1
+2018q1,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q1,10010,Coworking and Executive Suite Companies,2
+2018q1,10010,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2018q1,10010,"Technology, Advertising, Media, and Information",4
+2018q1,10011,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10011,Coworking and Executive Suite Companies,2
+2018q1,10011,Financial Services and Insurance,2
+2018q1,10011,"Technology, Advertising, Media, and Information",3
+2018q1,10012,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10012,"Construction, Engineering and Architecture",1
+2018q1,10012,Coworking and Executive Suite Companies,1
+2018q1,10012,"Technology, Advertising, Media, and Information",2
+2018q1,10013,Financial Services and Insurance,1
+2018q1,10013,Retail,1
+2018q1,10013,"Technology, Advertising, Media, and Information",2
+2018q1,10014,Retail,1
+2018q1,10014,"Technology, Advertising, Media, and Information",2
+2018q1,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q1,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2018q1,10016,Coworking and Executive Suite Companies,1
+2018q1,10016,Financial Services and Insurance,1
+2018q1,10016,Retail,2
+2018q1,10016,"Technology, Advertising, Media, and Information",1
+2018q1,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",7
+2018q1,10017,Financial Services and Insurance,9
+2018q1,10017,Government,2
+2018q1,10017,Legal Services,2
+2018q1,10017,"Technology, Advertising, Media, and Information",2
+2018q1,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),3
+2018q1,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2018q1,10018,"Construction, Engineering and Architecture",2
+2018q1,10018,Coworking and Executive Suite Companies,1
+2018q1,10018,Education,2
+2018q1,10018,Energy & Utilities,1
+2018q1,10018,Financial Services and Insurance,2
+2018q1,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2018q1,10018,Retail,4
+2018q1,10018,"Technology, Advertising, Media, and Information",2
+2018q1,10019,Coworking and Executive Suite Companies,1
+2018q1,10019,Financial Services and Insurance,4
+2018q1,10019,Healthcare,1
+2018q1,10019,Retail,1
+2018q1,10020,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10020,Financial Services and Insurance,3
+2018q1,10020,Legal Services,1
+2018q1,10020,"Technology, Advertising, Media, and Information",1
+2018q1,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",6
+2018q1,10022,"Construction, Engineering and Architecture",1
+2018q1,10022,Coworking and Executive Suite Companies,3
+2018q1,10022,Education,2
+2018q1,10022,Financial Services and Insurance,13
+2018q1,10022,Healthcare,1
+2018q1,10022,Legal Services,4
+2018q1,10022,"Technology, Advertising, Media, and Information",1
+2018q1,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q1,10036,Financial Services and Insurance,6
+2018q1,10036,Legal Services,2
+2018q1,10036,Retail,2
+2018q1,10036,"Technology, Advertising, Media, and Information",1
+2018q1,10038,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2018q1,10038,Government,1
+2018q1,10038,"Technology, Advertising, Media, and Information",2
+2018q1,10065,Real Estate (except coworking providers),1
+2018q1,10080,Financial Services and Insurance,1
+2018q1,10104,Legal Services,1
+2018q1,10105,Coworking and Executive Suite Companies,1
+2018q1,10106,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10107,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10111,Financial Services and Insurance,1
+2018q1,10118,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q1,10118,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2018q1,10119,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2018q1,10119,"Technology, Advertising, Media, and Information",2
+2018q1,10151,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q1,10151,Financial Services and Insurance,1
+2018q1,10152,Financial Services and Insurance,1
+2018q1,10153,Retail,1
+2018q1,10158,Government,1
+2018q1,10165,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q1,10165,Legal Services,1
+2018q1,10169,Legal Services,1
+2018q1,10171,Financial Services and Insurance,4
+2018q1,10172,Financial Services and Insurance,1
+2018q1,10175,Financial Services and Insurance,1
+2018q1,10281,Financial Services and Insurance,1
+2018q2,10001,"Construction, Engineering and Architecture",2
+2018q2,10001,Coworking and Executive Suite Companies,2
+2018q2,10001,Education,1
+2018q2,10001,Financial Services and Insurance,1
+2018q2,10001,Healthcare,1
+2018q2,10001,Retail,3
+2018q2,10001,"Technology, Advertising, Media, and Information",1
+2018q2,10003,Coworking and Executive Suite Companies,1
+2018q2,10003,Education,1
+2018q2,10003,Financial Services and Insurance,1
+2018q2,10003,Healthcare,1
+2018q2,10003,"Technology, Advertising, Media, and Information",5
+2018q2,10004,Financial Services and Insurance,2
+2018q2,10004,Government,1
+2018q2,10004,Legal Services,2
+2018q2,10004,"Technology, Advertising, Media, and Information",3
+2018q2,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q2,10005,Financial Services and Insurance,4
+2018q2,10005,Healthcare,1
+2018q2,10005,Retail,1
+2018q2,10005,"Technology, Advertising, Media, and Information",3
+2018q2,10006,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q2,10006,Coworking and Executive Suite Companies,1
+2018q2,10006,Financial Services and Insurance,1
+2018q2,10006,"Technology, Advertising, Media, and Information",2
+2018q2,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q2,10007,Financial Services and Insurance,1
+2018q2,10007,"Technology, Advertising, Media, and Information",2
+2018q2,10010,Coworking and Executive Suite Companies,1
+2018q2,10010,Legal Services,1
+2018q2,10010,Retail,1
+2018q2,10010,"Technology, Advertising, Media, and Information",3
+2018q2,10011,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q2,10011,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2018q2,10011,Coworking and Executive Suite Companies,1
+2018q2,10011,Financial Services and Insurance,1
+2018q2,10011,"Technology, Advertising, Media, and Information",1
+2018q2,10012,Personal Services and Recreation,1
+2018q2,10012,Retail,2
+2018q2,10012,"Technology, Advertising, Media, and Information",2
+2018q2,10013,Coworking and Executive Suite Companies,1
+2018q2,10013,Financial Services and Insurance,2
+2018q2,10013,Retail,1
+2018q2,10013,"Technology, Advertising, Media, and Information",1
+2018q2,10016,"Construction, Engineering and Architecture",1
+2018q2,10016,Coworking and Executive Suite Companies,2
+2018q2,10016,Education,1
+2018q2,10016,Financial Services and Insurance,1
+2018q2,10016,Healthcare,1
+2018q2,10016,Legal Services,1
+2018q2,10016,"Technology, Advertising, Media, and Information",1
+2018q2,10017,Financial Services and Insurance,7
+2018q2,10017,Healthcare,1
+2018q2,10017,Legal Services,1
+2018q2,10017,Real Estate (except coworking providers),1
+2018q2,10017,Retail,1
+2018q2,10017,"Technology, Advertising, Media, and Information",3
+2018q2,10017,Transportation,1
+2018q2,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2018q2,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q2,10018,"Construction, Engineering and Architecture",1
+2018q2,10018,Education,1
+2018q2,10018,Financial Services and Insurance,2
+2018q2,10018,Legal Services,1
+2018q2,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2018q2,10018,Pharmaceuticals,1
+2018q2,10018,Retail,6
+2018q2,10018,"Technology, Advertising, Media, and Information",2
+2018q2,10019,Education,1
+2018q2,10019,Financial Services and Insurance,2
+2018q2,10019,Legal Services,1
+2018q2,10019,Retail,1
+2018q2,10020,Financial Services and Insurance,2
+2018q2,10020,Legal Services,3
+2018q2,10022,Financial Services and Insurance,14
+2018q2,10022,Legal Services,1
+2018q2,10022,Real Estate (except coworking providers),1
+2018q2,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q2,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q2,10036,"Construction, Engineering and Architecture",1
+2018q2,10036,Coworking and Executive Suite Companies,1
+2018q2,10036,Financial Services and Insurance,7
+2018q2,10036,Legal Services,1
+2018q2,10036,Retail,2
+2018q2,10036,"Technology, Advertising, Media, and Information",2
+2018q2,10038,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q2,10038,Financial Services and Insurance,2
+2018q2,10041,Financial Services and Insurance,1
+2018q2,10105,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q2,10106,Financial Services and Insurance,1
+2018q2,10123,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q2,10152,Financial Services and Insurance,1
+2018q2,10158,Coworking and Executive Suite Companies,1
+2018q2,10158,Financial Services and Insurance,1
+2018q2,10166,Financial Services and Insurance,1
+2018q2,10166,Real Estate (except coworking providers),2
+2018q2,10168,Healthcare,1
+2018q2,10169,Legal Services,1
+2018q2,10170,Education,1
+2018q2,10171,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q2,10171,Financial Services and Insurance,1
+2018q2,10175,Financial Services and Insurance,2
+2018q2,10279,"Construction, Engineering and Architecture",1
+2018q2,10279,Legal Services,1
+2018q2,10281,Retail,1
+2018q2,10281,"Technology, Advertising, Media, and Information",1
+2018q2,10282,"Technology, Advertising, Media, and Information",1
+2018q2,10285,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10001,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2018q3,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q3,10001,Coworking and Executive Suite Companies,1
+2018q3,10001,Retail,2
+2018q3,10001,"Technology, Advertising, Media, and Information",7
+2018q3,10003,Personal Services and Recreation,1
+2018q3,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10004,Education,2
+2018q3,10004,Financial Services and Insurance,1
+2018q3,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10005,Financial Services and Insurance,4
+2018q3,10005,"Technology, Advertising, Media, and Information",1
+2018q3,10005,Transportation,1
+2018q3,10006,Legal Services,2
+2018q3,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q3,10007,Government,1
+2018q3,10007,"Technology, Advertising, Media, and Information",2
+2018q3,10010,Coworking and Executive Suite Companies,3
+2018q3,10010,Personal Services and Recreation,1
+2018q3,10010,"Technology, Advertising, Media, and Information",4
+2018q3,10011,Coworking and Executive Suite Companies,1
+2018q3,10011,"Technology, Advertising, Media, and Information",1
+2018q3,10012,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10012,Coworking and Executive Suite Companies,2
+2018q3,10012,Legal Services,1
+2018q3,10012,"Technology, Advertising, Media, and Information",4
+2018q3,10013,Coworking and Executive Suite Companies,2
+2018q3,10013,Healthcare,1
+2018q3,10013,"Technology, Advertising, Media, and Information",1
+2018q3,10014,Coworking and Executive Suite Companies,1
+2018q3,10014,Retail,1
+2018q3,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2018q3,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",6
+2018q3,10016,Coworking and Executive Suite Companies,4
+2018q3,10016,Pharmaceuticals,1
+2018q3,10016,"Technology, Advertising, Media, and Information",1
+2018q3,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q3,10017,"Construction, Engineering and Architecture",1
+2018q3,10017,Coworking and Executive Suite Companies,1
+2018q3,10017,Financial Services and Insurance,3
+2018q3,10017,Legal Services,3
+2018q3,10017,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2018q3,10017,Pharmaceuticals,1
+2018q3,10017,Real Estate (except coworking providers),1
+2018q3,10017,Retail,1
+2018q3,10017,"Technology, Advertising, Media, and Information",3
+2018q3,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2018q3,10018,"Construction, Engineering and Architecture",3
+2018q3,10018,Coworking and Executive Suite Companies,2
+2018q3,10018,Education,1
+2018q3,10018,Financial Services and Insurance,2
+2018q3,10018,Healthcare,1
+2018q3,10018,Real Estate (except coworking providers),1
+2018q3,10018,Retail,2
+2018q3,10018,"Technology, Advertising, Media, and Information",3
+2018q3,10019,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10019,Coworking and Executive Suite Companies,2
+2018q3,10019,Financial Services and Insurance,2
+2018q3,10019,Personal Services and Recreation,1
+2018q3,10019,Retail,1
+2018q3,10019,"Technology, Advertising, Media, and Information",2
+2018q3,10020,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10020,Financial Services and Insurance,2
+2018q3,10020,Legal Services,1
+2018q3,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q3,10022,Coworking and Executive Suite Companies,2
+2018q3,10022,Financial Services and Insurance,10
+2018q3,10022,Healthcare,1
+2018q3,10022,Legal Services,2
+2018q3,10022,Real Estate (except coworking providers),3
+2018q3,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2018q3,10036,Coworking and Executive Suite Companies,1
+2018q3,10036,Education,1
+2018q3,10036,Financial Services and Insurance,5
+2018q3,10036,Legal Services,2
+2018q3,10036,Retail,2
+2018q3,10036,"Technology, Advertising, Media, and Information",1
+2018q3,10038,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q3,10038,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q3,10038,"Construction, Engineering and Architecture",1
+2018q3,10038,Coworking and Executive Suite Companies,1
+2018q3,10038,Legal Services,1
+2018q3,10055,Financial Services and Insurance,2
+2018q3,10106,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q3,10118,"Technology, Advertising, Media, and Information",1
+2018q3,10123,Legal Services,1
+2018q3,10153,Financial Services and Insurance,1
+2018q3,10158,Financial Services and Insurance,1
+2018q3,10158,Government,1
+2018q3,10158,Legal Services,1
+2018q3,10166,Financial Services and Insurance,1
+2018q3,10171,Financial Services and Insurance,3
+2018q3,10174,Coworking and Executive Suite Companies,1
+2018q3,10175,Real Estate (except coworking providers),1
+2018q3,10271,Financial Services and Insurance,1
+2018q3,10271,Legal Services,2
+2018q3,10281,Energy & Utilities,1
+2018q3,10285,"Technology, Advertising, Media, and Information",1
+2018q4,10001,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q4,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2018q4,10001,"Construction, Engineering and Architecture",2
+2018q4,10001,Coworking and Executive Suite Companies,6
+2018q4,10001,Financial Services and Insurance,2
+2018q4,10001,Personal Services and Recreation,1
+2018q4,10001,Retail,4
+2018q4,10001,"Technology, Advertising, Media, and Information",4
+2018q4,10003,Coworking and Executive Suite Companies,2
+2018q4,10003,"Technology, Advertising, Media, and Information",1
+2018q4,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q4,10004,Coworking and Executive Suite Companies,1
+2018q4,10004,Education,1
+2018q4,10004,Financial Services and Insurance,2
+2018q4,10004,Legal Services,1
+2018q4,10004,"Technology, Advertising, Media, and Information",3
+2018q4,10004,Unclassifiable,1
+2018q4,10005,Financial Services and Insurance,2
+2018q4,10005,Legal Services,2
+2018q4,10005,"Technology, Advertising, Media, and Information",2
+2018q4,10006,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q4,10006,"Technology, Advertising, Media, and Information",2
+2018q4,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q4,10007,Government,2
+2018q4,10007,Legal Services,1
+2018q4,10007,"Technology, Advertising, Media, and Information",2
+2018q4,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q4,10010,Coworking and Executive Suite Companies,5
+2018q4,10010,Legal Services,1
+2018q4,10010,"Technology, Advertising, Media, and Information",1
+2018q4,10011,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q4,10011,Coworking and Executive Suite Companies,2
+2018q4,10011,Real Estate (except coworking providers),1
+2018q4,10011,"Technology, Advertising, Media, and Information",1
+2018q4,10012,Coworking and Executive Suite Companies,2
+2018q4,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q4,10013,Coworking and Executive Suite Companies,2
+2018q4,10013,Financial Services and Insurance,1
+2018q4,10013,Retail,1
+2018q4,10013,"Technology, Advertising, Media, and Information",2
+2018q4,10014,Coworking and Executive Suite Companies,1
+2018q4,10014,"Technology, Advertising, Media, and Information",2
+2018q4,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2018q4,10016,Coworking and Executive Suite Companies,1
+2018q4,10016,Legal Services,1
+2018q4,10016,Real Estate (except coworking providers),1
+2018q4,10016,Retail,1
+2018q4,10016,"Technology, Advertising, Media, and Information",1
+2018q4,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2018q4,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q4,10017,Coworking and Executive Suite Companies,1
+2018q4,10017,Financial Services and Insurance,6
+2018q4,10017,Legal Services,2
+2018q4,10017,Retail,1
+2018q4,10017,"Technology, Advertising, Media, and Information",4
+2018q4,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2018q4,10018,"Construction, Engineering and Architecture",1
+2018q4,10018,Coworking and Executive Suite Companies,3
+2018q4,10018,Financial Services and Insurance,3
+2018q4,10018,Personal Services and Recreation,1
+2018q4,10018,Retail,2
+2018q4,10018,"Technology, Advertising, Media, and Information",5
+2018q4,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q4,10019,Financial Services and Insurance,4
+2018q4,10019,Real Estate (except coworking providers),1
+2018q4,10019,Retail,1
+2018q4,10019,"Technology, Advertising, Media, and Information",1
+2018q4,10020,Financial Services and Insurance,1
+2018q4,10020,Healthcare,1
+2018q4,10020,"Technology, Advertising, Media, and Information",1
+2018q4,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2018q4,10022,Coworking and Executive Suite Companies,1
+2018q4,10022,Education,1
+2018q4,10022,Financial Services and Insurance,12
+2018q4,10022,Legal Services,1
+2018q4,10022,"Technology, Advertising, Media, and Information",1
+2018q4,10023,Financial Services and Insurance,1
+2018q4,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2018q4,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2018q4,10036,"Construction, Engineering and Architecture",2
+2018q4,10036,Coworking and Executive Suite Companies,1
+2018q4,10036,Financial Services and Insurance,6
+2018q4,10036,Legal Services,2
+2018q4,10036,"Technology, Advertising, Media, and Information",2
+2018q4,10038,Coworking and Executive Suite Companies,1
+2018q4,10038,Financial Services and Insurance,1
+2018q4,10038,Government,2
+2018q4,10118,"Construction, Engineering and Architecture",1
+2018q4,10119,Financial Services and Insurance,1
+2018q4,10119,Government,1
+2018q4,10119,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2018q4,10154,Financial Services and Insurance,1
+2018q4,10158,Financial Services and Insurance,2
+2018q4,10166,Legal Services,1
+2018q4,10168,Financial Services and Insurance,1
+2018q4,10170,Legal Services,1
+2018q4,10174,Legal Services,1
+2018q4,10177,Financial Services and Insurance,1
+2018q4,10271,Legal Services,1
+2018q4,10280,"Technology, Advertising, Media, and Information",1
+2018q4,10282,Financial Services and Insurance,1
+2018q4,10282,"Technology, Advertising, Media, and Information",1
+2018q4,10285,Pharmaceuticals,1
+2019q1,10001,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q1,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q1,10001,"Construction, Engineering and Architecture",1
+2019q1,10001,Coworking and Executive Suite Companies,4
+2019q1,10001,Financial Services and Insurance,1
+2019q1,10001,Legal Services,1
+2019q1,10001,Retail,4
+2019q1,10001,"Technology, Advertising, Media, and Information",6
+2019q1,10003,Coworking and Executive Suite Companies,3
+2019q1,10003,Retail,1
+2019q1,10003,"Technology, Advertising, Media, and Information",1
+2019q1,10004,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q1,10004,Financial Services and Insurance,2
+2019q1,10004,Healthcare,1
+2019q1,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),3
+2019q1,10005,Coworking and Executive Suite Companies,1
+2019q1,10005,Financial Services and Insurance,1
+2019q1,10005,Legal Services,2
+2019q1,10005,"Technology, Advertising, Media, and Information",2
+2019q1,10006,Coworking and Executive Suite Companies,1
+2019q1,10006,Financial Services and Insurance,1
+2019q1,10006,Healthcare,1
+2019q1,10006,"Technology, Advertising, Media, and Information",1
+2019q1,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q1,10007,Financial Services and Insurance,3
+2019q1,10007,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2019q1,10007,Retail,1
+2019q1,10007,"Technology, Advertising, Media, and Information",4
+2019q1,10010,Financial Services and Insurance,1
+2019q1,10010,"Technology, Advertising, Media, and Information",2
+2019q1,10011,Coworking and Executive Suite Companies,2
+2019q1,10011,Financial Services and Insurance,1
+2019q1,10011,Retail,1
+2019q1,10011,"Technology, Advertising, Media, and Information",1
+2019q1,10012,Financial Services and Insurance,1
+2019q1,10012,Healthcare,1
+2019q1,10012,Real Estate (except coworking providers),1
+2019q1,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q1,10013,Coworking and Executive Suite Companies,1
+2019q1,10013,Financial Services and Insurance,3
+2019q1,10013,Retail,2
+2019q1,10013,"Technology, Advertising, Media, and Information",2
+2019q1,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q1,10016,Coworking and Executive Suite Companies,2
+2019q1,10016,Retail,1
+2019q1,10016,"Technology, Advertising, Media, and Information",3
+2019q1,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2019q1,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",5
+2019q1,10017,"Construction, Engineering and Architecture",1
+2019q1,10017,Coworking and Executive Suite Companies,1
+2019q1,10017,Financial Services and Insurance,6
+2019q1,10017,Personal Services and Recreation,1
+2019q1,10017,Retail,1
+2019q1,10017,"Technology, Advertising, Media, and Information",2
+2019q1,10017,Transportation,1
+2019q1,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q1,10018,Coworking and Executive Suite Companies,3
+2019q1,10018,Financial Services and Insurance,1
+2019q1,10018,Personal Services and Recreation,1
+2019q1,10018,Retail,6
+2019q1,10018,"Technology, Advertising, Media, and Information",3
+2019q1,10019,Coworking and Executive Suite Companies,1
+2019q1,10019,Financial Services and Insurance,2
+2019q1,10019,Healthcare,1
+2019q1,10019,Real Estate (except coworking providers),1
+2019q1,10019,Retail,1
+2019q1,10020,Financial Services and Insurance,2
+2019q1,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2019q1,10022,Financial Services and Insurance,10
+2019q1,10022,Government,1
+2019q1,10022,Legal Services,1
+2019q1,10022,Real Estate (except coworking providers),3
+2019q1,10022,Retail,3
+2019q1,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2019q1,10036,"Construction, Engineering and Architecture",1
+2019q1,10036,Coworking and Executive Suite Companies,2
+2019q1,10036,Financial Services and Insurance,4
+2019q1,10036,Legal Services,1
+2019q1,10036,"Technology, Advertising, Media, and Information",3
+2019q1,10038,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2019q1,10038,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q1,10038,Coworking and Executive Suite Companies,1
+2019q1,10038,"Technology, Advertising, Media, and Information",2
+2019q1,10080,Financial Services and Insurance,1
+2019q1,10104,Legal Services,1
+2019q1,10118,Legal Services,1
+2019q1,10119,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q1,10165,"Technology, Advertising, Media, and Information",1
+2019q1,10166,Legal Services,1
+2019q1,10168,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2019q1,10169,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q1,10169,Coworking and Executive Suite Companies,1
+2019q1,10169,Real Estate (except coworking providers),1
+2019q1,10170,Government,1
+2019q1,10178,Financial Services and Insurance,1
+2019q1,10279,"Technology, Advertising, Media, and Information",1
+2019q1,10281,Coworking and Executive Suite Companies,1
+2019q1,10281,Retail,1
+2019q1,10282,"Technology, Advertising, Media, and Information",1
+2019q2,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2019q2,10001,Coworking and Executive Suite Companies,1
+2019q2,10001,Financial Services and Insurance,4
+2019q2,10001,Legal Services,1
+2019q2,10001,Retail,2
+2019q2,10001,"Technology, Advertising, Media, and Information",2
+2019q2,10003,Coworking and Executive Suite Companies,1
+2019q2,10003,"Technology, Advertising, Media, and Information",2
+2019q2,10004,"Construction, Engineering and Architecture",1
+2019q2,10004,Financial Services and Insurance,1
+2019q2,10004,Legal Services,1
+2019q2,10004,Real Estate (except coworking providers),1
+2019q2,10004,"Technology, Advertising, Media, and Information",3
+2019q2,10005,Coworking and Executive Suite Companies,3
+2019q2,10005,Energy & Utilities,1
+2019q2,10005,Financial Services and Insurance,2
+2019q2,10005,Legal Services,2
+2019q2,10005,Retail,1
+2019q2,10005,"Technology, Advertising, Media, and Information",2
+2019q2,10006,"Technology, Advertising, Media, and Information",2
+2019q2,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q2,10007,"Construction, Engineering and Architecture",2
+2019q2,10007,Education,1
+2019q2,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q2,10010,Retail,1
+2019q2,10010,"Technology, Advertising, Media, and Information",1
+2019q2,10011,Coworking and Executive Suite Companies,2
+2019q2,10011,Healthcare,1
+2019q2,10011,"Technology, Advertising, Media, and Information",3
+2019q2,10012,"Technology, Advertising, Media, and Information",1
+2019q2,10013,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q2,10013,Financial Services and Insurance,1
+2019q2,10013,Personal Services and Recreation,1
+2019q2,10013,"Technology, Advertising, Media, and Information",2
+2019q2,10014,Financial Services and Insurance,1
+2019q2,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q2,10016,Coworking and Executive Suite Companies,3
+2019q2,10016,Financial Services and Insurance,3
+2019q2,10016,Personal Services and Recreation,1
+2019q2,10016,"Technology, Advertising, Media, and Information",8
+2019q2,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q2,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q2,10017,Financial Services and Insurance,7
+2019q2,10017,Legal Services,1
+2019q2,10017,Retail,1
+2019q2,10017,"Technology, Advertising, Media, and Information",4
+2019q2,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q2,10018,"Construction, Engineering and Architecture",1
+2019q2,10018,Coworking and Executive Suite Companies,3
+2019q2,10018,Financial Services and Insurance,1
+2019q2,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2019q2,10018,Personal Services and Recreation,1
+2019q2,10018,Retail,5
+2019q2,10018,"Technology, Advertising, Media, and Information",2
+2019q2,10018,Transportation,1
+2019q2,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q2,10019,Education,1
+2019q2,10019,Financial Services and Insurance,4
+2019q2,10019,Legal Services,1
+2019q2,10019,"Technology, Advertising, Media, and Information",2
+2019q2,10020,Financial Services and Insurance,4
+2019q2,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q2,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q2,10022,Coworking and Executive Suite Companies,1
+2019q2,10022,Financial Services and Insurance,6
+2019q2,10022,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2019q2,10022,"Technology, Advertising, Media, and Information",1
+2019q2,10036,Coworking and Executive Suite Companies,6
+2019q2,10036,Financial Services and Insurance,4
+2019q2,10036,Legal Services,7
+2019q2,10036,"Technology, Advertising, Media, and Information",1
+2019q2,10038,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q2,10038,Coworking and Executive Suite Companies,2
+2019q2,10038,Financial Services and Insurance,1
+2019q2,10038,Government,1
+2019q2,10041,Financial Services and Insurance,1
+2019q2,10041,"Technology, Advertising, Media, and Information",2
+2019q2,10107,"Technology, Advertising, Media, and Information",1
+2019q2,10112,Legal Services,1
+2019q2,10118,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q2,10118,Financial Services and Insurance,1
+2019q2,10118,"Technology, Advertising, Media, and Information",1
+2019q2,10154,Financial Services and Insurance,1
+2019q2,10168,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q2,10171,Financial Services and Insurance,1
+2019q2,10178,Financial Services and Insurance,1
+2019q2,10271,"Technology, Advertising, Media, and Information",1
+2019q2,10281,Financial Services and Insurance,1
+2019q2,10281,Retail,1
+2019q2,10281,"Technology, Advertising, Media, and Information",1
+2019q2,10285,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q3,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q3,10001,Financial Services and Insurance,2
+2019q3,10001,"Technology, Advertising, Media, and Information",2
+2019q3,10003,"Technology, Advertising, Media, and Information",1
+2019q3,10004,Financial Services and Insurance,2
+2019q3,10004,Retail,1
+2019q3,10004,"Technology, Advertising, Media, and Information",2
+2019q3,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q3,10005,Retail,1
+2019q3,10005,"Technology, Advertising, Media, and Information",1
+2019q3,10007,Coworking and Executive Suite Companies,1
+2019q3,10007,Legal Services,1
+2019q3,10007,Retail,2
+2019q3,10007,"Technology, Advertising, Media, and Information",2
+2019q3,10010,"Technology, Advertising, Media, and Information",1
+2019q3,10011,Financial Services and Insurance,2
+2019q3,10011,"Technology, Advertising, Media, and Information",3
+2019q3,10012,Financial Services and Insurance,2
+2019q3,10013,Financial Services and Insurance,1
+2019q3,10013,Retail,1
+2019q3,10013,"Technology, Advertising, Media, and Information",2
+2019q3,10014,"Technology, Advertising, Media, and Information",2
+2019q3,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q3,10016,Coworking and Executive Suite Companies,1
+2019q3,10016,Retail,2
+2019q3,10016,"Technology, Advertising, Media, and Information",4
+2019q3,10016,Transportation,1
+2019q3,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q3,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q3,10017,Financial Services and Insurance,3
+2019q3,10017,Retail,1
+2019q3,10017,"Technology, Advertising, Media, and Information",1
+2019q3,10018,"Construction, Engineering and Architecture",2
+2019q3,10018,Coworking and Executive Suite Companies,2
+2019q3,10018,Financial Services and Insurance,1
+2019q3,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2019q3,10018,Retail,3
+2019q3,10018,"Technology, Advertising, Media, and Information",1
+2019q3,10019,Education,1
+2019q3,10019,Financial Services and Insurance,2
+2019q3,10019,Legal Services,1
+2019q3,10020,Legal Services,1
+2019q3,10020,Transportation,1
+2019q3,10022,Coworking and Executive Suite Companies,4
+2019q3,10022,Financial Services and Insurance,2
+2019q3,10022,Legal Services,1
+2019q3,10022,Real Estate (except coworking providers),1
+2019q3,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q3,10036,"Construction, Engineering and Architecture",1
+2019q3,10036,Financial Services and Insurance,1
+2019q3,10036,Healthcare,1
+2019q3,10036,Legal Services,2
+2019q3,10036,Real Estate (except coworking providers),1
+2019q3,10036,"Technology, Advertising, Media, and Information",5
+2019q3,10038,Coworking and Executive Suite Companies,1
+2019q3,10038,Financial Services and Insurance,1
+2019q3,10038,Legal Services,1
+2019q3,10038,Retail,1
+2019q3,10041,Government,1
+2019q3,10055,Financial Services and Insurance,1
+2019q3,10105,Financial Services and Insurance,2
+2019q3,10112,Legal Services,1
+2019q3,10118,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q3,10118,"Technology, Advertising, Media, and Information",1
+2019q3,10119,Transportation,1
+2019q3,10158,Financial Services and Insurance,1
+2019q3,10167,Financial Services and Insurance,1
+2019q3,10171,Government,1
+2019q3,10280,"Technology, Advertising, Media, and Information",1
+2019q4,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2019q4,10001,Coworking and Executive Suite Companies,1
+2019q4,10001,Education,1
+2019q4,10001,Financial Services and Insurance,1
+2019q4,10001,Healthcare,1
+2019q4,10001,Legal Services,1
+2019q4,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2019q4,10001,Personal Services and Recreation,1
+2019q4,10001,"Technology, Advertising, Media, and Information",5
+2019q4,10001,Transportation,1
+2019q4,10003,Government,1
+2019q4,10004,"Construction, Engineering and Architecture",1
+2019q4,10004,Financial Services and Insurance,2
+2019q4,10004,Government,1
+2019q4,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q4,10005,"Construction, Engineering and Architecture",1
+2019q4,10005,Financial Services and Insurance,1
+2019q4,10005,Retail,1
+2019q4,10005,"Technology, Advertising, Media, and Information",2
+2019q4,10006,"Technology, Advertising, Media, and Information",1
+2019q4,10007,Coworking and Executive Suite Companies,1
+2019q4,10007,Financial Services and Insurance,1
+2019q4,10007,Legal Services,1
+2019q4,10007,"Technology, Advertising, Media, and Information",4
+2019q4,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q4,10010,Coworking and Executive Suite Companies,1
+2019q4,10011,"Technology, Advertising, Media, and Information",2
+2019q4,10012,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q4,10012,"Technology, Advertising, Media, and Information",2
+2019q4,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q4,10014,Financial Services and Insurance,1
+2019q4,10014,"Technology, Advertising, Media, and Information",1
+2019q4,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q4,10016,Coworking and Executive Suite Companies,3
+2019q4,10016,Financial Services and Insurance,2
+2019q4,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q4,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",5
+2019q4,10017,Coworking and Executive Suite Companies,1
+2019q4,10017,Financial Services and Insurance,1
+2019q4,10017,Legal Services,2
+2019q4,10017,"Technology, Advertising, Media, and Information",2
+2019q4,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q4,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q4,10018,Coworking and Executive Suite Companies,1
+2019q4,10018,Financial Services and Insurance,2
+2019q4,10018,Healthcare,1
+2019q4,10018,Legal Services,1
+2019q4,10018,Personal Services and Recreation,1
+2019q4,10018,Retail,1
+2019q4,10018,"Technology, Advertising, Media, and Information",1
+2019q4,10018,Transportation,1
+2019q4,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2019q4,10019,Financial Services and Insurance,1
+2019q4,10019,Legal Services,1
+2019q4,10019,Retail,1
+2019q4,10019,"Technology, Advertising, Media, and Information",1
+2019q4,10019,Transportation,1
+2019q4,10020,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q4,10020,Coworking and Executive Suite Companies,1
+2019q4,10020,Legal Services,2
+2019q4,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2019q4,10022,Coworking and Executive Suite Companies,1
+2019q4,10022,Financial Services and Insurance,5
+2019q4,10022,"Technology, Advertising, Media, and Information",1
+2019q4,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2019q4,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q4,10036,Financial Services and Insurance,3
+2019q4,10036,Real Estate (except coworking providers),1
+2019q4,10036,"Technology, Advertising, Media, and Information",2
+2019q4,10038,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2019q4,10038,Government,1
+2019q4,10041,Government,2
+2019q4,10080,"Technology, Advertising, Media, and Information",1
+2019q4,10118,"Technology, Advertising, Media, and Information",1
+2019q4,10158,Legal Services,1
+2019q4,10167,Financial Services and Insurance,1
+2019q4,10170,Pharmaceuticals,1
+2019q4,10171,Financial Services and Insurance,1
+2019q4,10199,"Technology, Advertising, Media, and Information",1
+2019q4,10281,Financial Services and Insurance,2
+2019q4,10282,Healthcare,1
+2020q1,10001,"Construction, Engineering and Architecture",1
+2020q1,10001,Financial Services and Insurance,3
+2020q1,10001,Healthcare,1
+2020q1,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2020q1,10001,Real Estate (except coworking providers),1
+2020q1,10001,Retail,1
+2020q1,10001,TBD,1
+2020q1,10001,"Technology, Advertising, Media, and Information",4
+2020q1,10001,Transportation,1
+2020q1,10003,"Technology, Advertising, Media, and Information",1
+2020q1,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2020q1,10004,Education,2
+2020q1,10004,Financial Services and Insurance,1
+2020q1,10004,"Technology, Advertising, Media, and Information",1
+2020q1,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2020q1,10005,Financial Services and Insurance,1
+2020q1,10005,Legal Services,1
+2020q1,10005,"Technology, Advertising, Media, and Information",1
+2020q1,10006,"Construction, Engineering and Architecture",1
+2020q1,10006,Coworking and Executive Suite Companies,1
+2020q1,10006,Financial Services and Insurance,1
+2020q1,10006,Government,1
+2020q1,10006,"Technology, Advertising, Media, and Information",3
+2020q1,10007,Coworking and Executive Suite Companies,1
+2020q1,10007,Financial Services and Insurance,1
+2020q1,10007,Legal Services,1
+2020q1,10007,"Technology, Advertising, Media, and Information",2
+2020q1,10011,"Construction, Engineering and Architecture",1
+2020q1,10011,Education,1
+2020q1,10011,Financial Services and Insurance,1
+2020q1,10011,"Technology, Advertising, Media, and Information",1
+2020q1,10012,Personal Services and Recreation,1
+2020q1,10013,"Technology, Advertising, Media, and Information",3
+2020q1,10014,Financial Services and Insurance,1
+2020q1,10014,"Technology, Advertising, Media, and Information",1
+2020q1,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q1,10016,Financial Services and Insurance,1
+2020q1,10016,Legal Services,1
+2020q1,10016,Personal Services and Recreation,1
+2020q1,10016,"Technology, Advertising, Media, and Information",2
+2020q1,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2020q1,10017,Financial Services and Insurance,4
+2020q1,10017,Healthcare,1
+2020q1,10017,Real Estate (except coworking providers),1
+2020q1,10017,"Technology, Advertising, Media, and Information",4
+2020q1,10018,"Construction, Engineering and Architecture",1
+2020q1,10018,Financial Services and Insurance,2
+2020q1,10018,Government,1
+2020q1,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2020q1,10018,Retail,2
+2020q1,10018,"Technology, Advertising, Media, and Information",3
+2020q1,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2020q1,10019,Retail,1
+2020q1,10020,Financial Services and Insurance,1
+2020q1,10020,Legal Services,1
+2020q1,10022,Financial Services and Insurance,12
+2020q1,10022,Legal Services,3
+2020q1,10022,Real Estate (except coworking providers),1
+2020q1,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q1,10036,Education,1
+2020q1,10036,Financial Services and Insurance,3
+2020q1,10036,Legal Services,2
+2020q1,10036,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2020q1,10036,"Technology, Advertising, Media, and Information",5
+2020q1,10038,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q1,10038,Education,1
+2020q1,10038,Financial Services and Insurance,1
+2020q1,10041,Retail,1
+2020q1,10055,Financial Services and Insurance,1
+2020q1,10104,Real Estate (except coworking providers),1
+2020q1,10105,Financial Services and Insurance,1
+2020q1,10106,Financial Services and Insurance,1
+2020q1,10107,"Technology, Advertising, Media, and Information",1
+2020q1,10110,Legal Services,1
+2020q1,10119,"Construction, Engineering and Architecture",1
+2020q1,10119,Coworking and Executive Suite Companies,1
+2020q1,10119,"Technology, Advertising, Media, and Information",1
+2020q1,10152,Real Estate (except coworking providers),1
+2020q1,10153,Financial Services and Insurance,2
+2020q1,10158,Legal Services,2
+2020q1,10166,Financial Services and Insurance,1
+2020q1,10167,Financial Services and Insurance,1
+2020q1,10168,Coworking and Executive Suite Companies,1
+2020q1,10169,Financial Services and Insurance,1
+2020q1,10171,Financial Services and Insurance,1
+2020q1,10173,Real Estate (except coworking providers),1
+2020q1,10177,Retail,1
+2020q1,10178,Financial Services and Insurance,1
+2020q1,10271,"Construction, Engineering and Architecture",1
+2020q1,10281,"Technology, Advertising, Media, and Information",1
+2020q1,10282,"Technology, Advertising, Media, and Information",1
+2020q2,10001,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2020q2,10001,Financial Services and Insurance,1
+2020q2,10001,"Technology, Advertising, Media, and Information",2
+2020q2,10004,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q2,10004,Government,1
+2020q2,10004,Legal Services,1
+2020q2,10005,"Construction, Engineering and Architecture",1
+2020q2,10005,Government,1
+2020q2,10005,"Technology, Advertising, Media, and Information",2
+2020q2,10006,Financial Services and Insurance,1
+2020q2,10006,Healthcare,1
+2020q2,10006,Legal Services,1
+2020q2,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q2,10007,Energy & Utilities,1
+2020q2,10007,Legal Services,1
+2020q2,10007,TBD,1
+2020q2,10010,Financial Services and Insurance,1
+2020q2,10010,"Technology, Advertising, Media, and Information",2
+2020q2,10011,"Technology, Advertising, Media, and Information",2
+2020q2,10014,"Technology, Advertising, Media, and Information",2
+2020q2,10016,Financial Services and Insurance,1
+2020q2,10016,Healthcare,1
+2020q2,10016,"Technology, Advertising, Media, and Information",1
+2020q2,10017,Coworking and Executive Suite Companies,1
+2020q2,10017,Financial Services and Insurance,5
+2020q2,10017,Healthcare,1
+2020q2,10017,"Technology, Advertising, Media, and Information",2
+2020q2,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2020q2,10018,Coworking and Executive Suite Companies,1
+2020q2,10018,"Technology, Advertising, Media, and Information",2
+2020q2,10019,Coworking and Executive Suite Companies,1
+2020q2,10019,"Technology, Advertising, Media, and Information",1
+2020q2,10020,Financial Services and Insurance,1
+2020q2,10020,Legal Services,1
+2020q2,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2020q2,10022,Financial Services and Insurance,5
+2020q2,10022,Legal Services,1
+2020q2,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q2,10036,Financial Services and Insurance,5
+2020q2,10036,Legal Services,1
+2020q2,10036,Real Estate (except coworking providers),2
+2020q2,10036,"Technology, Advertising, Media, and Information",2
+2020q2,10038,"Technology, Advertising, Media, and Information",1
+2020q2,10080,Legal Services,1
+2020q2,10107,Retail,1
+2020q2,10123,Real Estate (except coworking providers),1
+2020q2,10153,Real Estate (except coworking providers),1
+2020q2,10165,Financial Services and Insurance,1
+2020q2,10166,Financial Services and Insurance,1
+2020q2,10167,Financial Services and Insurance,1
+2020q2,10168,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q2,10176,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2020q3,10001,Government,1
+2020q3,10001,Retail,1
+2020q3,10001,"Technology, Advertising, Media, and Information",2
+2020q3,10003,"Technology, Advertising, Media, and Information",1
+2020q3,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10005,Financial Services and Insurance,1
+2020q3,10005,"Technology, Advertising, Media, and Information",1
+2020q3,10006,Real Estate (except coworking providers),1
+2020q3,10006,"Technology, Advertising, Media, and Information",1
+2020q3,10007,Financial Services and Insurance,1
+2020q3,10010,Legal Services,1
+2020q3,10010,Retail,1
+2020q3,10011,Energy & Utilities,1
+2020q3,10011,Real Estate (except coworking providers),1
+2020q3,10012,Financial Services and Insurance,1
+2020q3,10014,Financial Services and Insurance,1
+2020q3,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10016,Legal Services,1
+2020q3,10016,Real Estate (except coworking providers),1
+2020q3,10016,"Technology, Advertising, Media, and Information",2
+2020q3,10017,Financial Services and Insurance,1
+2020q3,10017,Legal Services,1
+2020q3,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10018,Financial Services and Insurance,2
+2020q3,10018,Legal Services,1
+2020q3,10018,Retail,1
+2020q3,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10019,Financial Services and Insurance,2
+2020q3,10020,"Technology, Advertising, Media, and Information",1
+2020q3,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10022,Financial Services and Insurance,5
+2020q3,10022,Legal Services,1
+2020q3,10022,Real Estate (except coworking providers),1
+2020q3,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10036,Education,1
+2020q3,10036,Financial Services and Insurance,1
+2020q3,10036,Healthcare,1
+2020q3,10036,Pharmaceuticals,1
+2020q3,10036,Real Estate (except coworking providers),1
+2020q3,10036,Retail,1
+2020q3,10038,Financial Services and Insurance,1
+2020q3,10038,Legal Services,1
+2020q3,10055,Financial Services and Insurance,1
+2020q3,10107,Financial Services and Insurance,1
+2020q3,10122,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10153,Financial Services and Insurance,1
+2020q3,10154,Real Estate (except coworking providers),1
+2020q3,10165,Legal Services,1
+2020q3,10166,Real Estate (except coworking providers),1
+2020q3,10167,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2020q3,10169,"Technology, Advertising, Media, and Information",1
+2020q3,10171,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q3,10172,"Technology, Advertising, Media, and Information",1
+2020q3,10280,Retail,1
+2020q4,10001,"Construction, Engineering and Architecture",1
+2020q4,10001,Healthcare,1
+2020q4,10001,"Technology, Advertising, Media, and Information",3
+2020q4,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q4,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2020q4,10004,Retail,1
+2020q4,10004,"Technology, Advertising, Media, and Information",1
+2020q4,10005,Coworking and Executive Suite Companies,1
+2020q4,10005,Financial Services and Insurance,1
+2020q4,10005,"Technology, Advertising, Media, and Information",2
+2020q4,10006,Financial Services and Insurance,2
+2020q4,10007,Coworking and Executive Suite Companies,1
+2020q4,10007,Government,1
+2020q4,10010,Coworking and Executive Suite Companies,1
+2020q4,10010,Retail,1
+2020q4,10011,Education,1
+2020q4,10012,"Technology, Advertising, Media, and Information",1
+2020q4,10013,"Technology, Advertising, Media, and Information",1
+2020q4,10016,Government,1
+2020q4,10016,Healthcare,1
+2020q4,10016,Real Estate (except coworking providers),1
+2020q4,10016,"Technology, Advertising, Media, and Information",1
+2020q4,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q4,10017,Financial Services and Insurance,4
+2020q4,10017,Healthcare,1
+2020q4,10017,Legal Services,1
+2020q4,10017,Real Estate (except coworking providers),1
+2020q4,10017,"Technology, Advertising, Media, and Information",1
+2020q4,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2020q4,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2020q4,10018,"Construction, Engineering and Architecture",2
+2020q4,10018,Financial Services and Insurance,3
+2020q4,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",3
+2020q4,10018,"Technology, Advertising, Media, and Information",4
+2020q4,10019,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2020q4,10019,Financial Services and Insurance,3
+2020q4,10019,Legal Services,3
+2020q4,10019,Real Estate (except coworking providers),1
+2020q4,10019,"Technology, Advertising, Media, and Information",1
+2020q4,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q4,10022,Energy & Utilities,1
+2020q4,10022,Financial Services and Insurance,2
+2020q4,10022,Healthcare,2
+2020q4,10022,Legal Services,5
+2020q4,10022,Real Estate (except coworking providers),2
+2020q4,10036,Financial Services and Insurance,1
+2020q4,10036,Legal Services,1
+2020q4,10036,"Technology, Advertising, Media, and Information",3
+2020q4,10065,Financial Services and Insurance,2
+2020q4,10106,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2020q4,10118,Financial Services and Insurance,2
+2020q4,10118,Retail,1
+2020q4,10151,Legal Services,1
+2020q4,10153,Financial Services and Insurance,2
+2020q4,10166,Financial Services and Insurance,1
+2020q4,10174,Financial Services and Insurance,1
+2020q4,10271,Financial Services and Insurance,1
+2021q1,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2021q1,10001,Personal Services and Recreation,1
+2021q1,10001,Retail,6
+2021q1,10001,"Technology, Advertising, Media, and Information",1
+2021q1,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q1,10004,Legal Services,1
+2021q1,10004,"Technology, Advertising, Media, and Information",2
+2021q1,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10005,Legal Services,1
+2021q1,10005,Retail,1
+2021q1,10006,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10006,Financial Services and Insurance,1
+2021q1,10006,Government,1
+2021q1,10006,Legal Services,1
+2021q1,10006,Real Estate (except coworking providers),1
+2021q1,10006,"Technology, Advertising, Media, and Information",1
+2021q1,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10007,Government,1
+2021q1,10007,"Technology, Advertising, Media, and Information",1
+2021q1,10010,Pharmaceuticals,1
+2021q1,10010,Retail,1
+2021q1,10011,Financial Services and Insurance,1
+2021q1,10012,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10012,Healthcare,1
+2021q1,10012,Retail,1
+2021q1,10012,"Technology, Advertising, Media, and Information",1
+2021q1,10014,Healthcare,1
+2021q1,10014,"Technology, Advertising, Media, and Information",1
+2021q1,10016,Education,1
+2021q1,10016,Financial Services and Insurance,2
+2021q1,10016,Healthcare,1
+2021q1,10016,Retail,2
+2021q1,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2021q1,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10017,Education,2
+2021q1,10017,Financial Services and Insurance,5
+2021q1,10017,Real Estate (except coworking providers),1
+2021q1,10017,TBD,1
+2021q1,10017,"Technology, Advertising, Media, and Information",1
+2021q1,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2021q1,10018,"Construction, Engineering and Architecture",1
+2021q1,10018,Legal Services,1
+2021q1,10018,Personal Services and Recreation,2
+2021q1,10018,Real Estate (except coworking providers),1
+2021q1,10018,Retail,3
+2021q1,10018,"Technology, Advertising, Media, and Information",3
+2021q1,10019,Financial Services and Insurance,1
+2021q1,10019,Healthcare,1
+2021q1,10019,Legal Services,2
+2021q1,10019,Retail,1
+2021q1,10019,"Technology, Advertising, Media, and Information",2
+2021q1,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q1,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2021q1,10022,Energy & Utilities,1
+2021q1,10022,Financial Services and Insurance,10
+2021q1,10022,Healthcare,1
+2021q1,10022,Legal Services,3
+2021q1,10022,Retail,1
+2021q1,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2021q1,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10036,Financial Services and Insurance,2
+2021q1,10036,Legal Services,2
+2021q1,10036,Retail,2
+2021q1,10036,"Technology, Advertising, Media, and Information",1
+2021q1,10055,Financial Services and Insurance,1
+2021q1,10104,"Technology, Advertising, Media, and Information",2
+2021q1,10105,Financial Services and Insurance,1
+2021q1,10119,Financial Services and Insurance,2
+2021q1,10123,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10154,Financial Services and Insurance,1
+2021q1,10165,Financial Services and Insurance,1
+2021q1,10165,Legal Services,1
+2021q1,10166,Financial Services and Insurance,1
+2021q1,10167,Financial Services and Insurance,3
+2021q1,10168,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q1,10170,Legal Services,2
+2021q1,10171,Financial Services and Insurance,1
+2021q1,10176,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q1,10177,Financial Services and Insurance,1
+2021q1,10271,Retail,1
+2021q2,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10001,Healthcare,1
+2021q2,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",2
+2021q2,10001,Real Estate (except coworking providers),2
+2021q2,10001,Retail,5
+2021q2,10001,"Technology, Advertising, Media, and Information",3
+2021q2,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10003,"Technology, Advertising, Media, and Information",1
+2021q2,10004,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10004,"Technology, Advertising, Media, and Information",1
+2021q2,10005,Coworking and Executive Suite Companies,1
+2021q2,10005,Financial Services and Insurance,5
+2021q2,10005,Legal Services,2
+2021q2,10005,Real Estate (except coworking providers),1
+2021q2,10005,"Technology, Advertising, Media, and Information",2
+2021q2,10007,Legal Services,1
+2021q2,10007,"Technology, Advertising, Media, and Information",2
+2021q2,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q2,10010,"Construction, Engineering and Architecture",1
+2021q2,10010,Healthcare,1
+2021q2,10010,Retail,2
+2021q2,10010,"Technology, Advertising, Media, and Information",4
+2021q2,10010,Transportation,1
+2021q2,10011,Financial Services and Insurance,2
+2021q2,10011,Real Estate (except coworking providers),1
+2021q2,10011,"Technology, Advertising, Media, and Information",4
+2021q2,10012,Retail,1
+2021q2,10012,"Technology, Advertising, Media, and Information",2
+2021q2,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10013,Coworking and Executive Suite Companies,1
+2021q2,10013,Legal Services,1
+2021q2,10013,Retail,1
+2021q2,10013,"Technology, Advertising, Media, and Information",1
+2021q2,10014,Coworking and Executive Suite Companies,1
+2021q2,10014,Financial Services and Insurance,1
+2021q2,10014,Healthcare,1
+2021q2,10014,"Technology, Advertising, Media, and Information",1
+2021q2,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10016,Energy & Utilities,1
+2021q2,10016,Personal Services and Recreation,1
+2021q2,10016,Pharmaceuticals,1
+2021q2,10016,Retail,2
+2021q2,10016,"Technology, Advertising, Media, and Information",1
+2021q2,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q2,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2021q2,10017,Financial Services and Insurance,11
+2021q2,10017,Legal Services,2
+2021q2,10017,Real Estate (except coworking providers),1
+2021q2,10017,Retail,1
+2021q2,10017,"Technology, Advertising, Media, and Information",2
+2021q2,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q2,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2021q2,10018,"Construction, Engineering and Architecture",2
+2021q2,10018,Healthcare,1
+2021q2,10018,Legal Services,1
+2021q2,10018,Real Estate (except coworking providers),1
+2021q2,10018,Retail,3
+2021q2,10018,"Technology, Advertising, Media, and Information",1
+2021q2,10018,Transportation,1
+2021q2,10019,Coworking and Executive Suite Companies,1
+2021q2,10019,Education,1
+2021q2,10019,Financial Services and Insurance,1
+2021q2,10019,Legal Services,1
+2021q2,10019,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2021q2,10019,Pharmaceuticals,2
+2021q2,10020,Legal Services,1
+2021q2,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q2,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10022,Financial Services and Insurance,9
+2021q2,10022,Government,1
+2021q2,10022,Healthcare,1
+2021q2,10022,Pharmaceuticals,1
+2021q2,10022,Real Estate (except coworking providers),1
+2021q2,10022,TBD,1
+2021q2,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10036,Coworking and Executive Suite Companies,1
+2021q2,10036,Energy & Utilities,1
+2021q2,10036,Pharmaceuticals,1
+2021q2,10038,Legal Services,1
+2021q2,10038,"Technology, Advertising, Media, and Information",1
+2021q2,10106,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10106,Financial Services and Insurance,1
+2021q2,10111,Financial Services and Insurance,2
+2021q2,10119,Financial Services and Insurance,1
+2021q2,10123,"Technology, Advertising, Media, and Information",1
+2021q2,10151,Financial Services and Insurance,1
+2021q2,10152,Financial Services and Insurance,1
+2021q2,10153,Financial Services and Insurance,1
+2021q2,10165,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10165,Coworking and Executive Suite Companies,1
+2021q2,10165,Financial Services and Insurance,1
+2021q2,10167,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q2,10170,Coworking and Executive Suite Companies,1
+2021q2,10171,Financial Services and Insurance,1
+2021q2,10178,Legal Services,1
+2021q2,10281,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q3,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2021q3,10001,Education,1
+2021q3,10001,Financial Services and Insurance,1
+2021q3,10001,Legal Services,1
+2021q3,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2021q3,10001,Pharmaceuticals,1
+2021q3,10001,Retail,1
+2021q3,10001,TBD,2
+2021q3,10001,"Technology, Advertising, Media, and Information",3
+2021q3,10003,Financial Services and Insurance,2
+2021q3,10003,TBD,1
+2021q3,10003,"Technology, Advertising, Media, and Information",1
+2021q3,10004,Coworking and Executive Suite Companies,1
+2021q3,10004,Financial Services and Insurance,1
+2021q3,10004,Legal Services,1
+2021q3,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10005,Financial Services and Insurance,1
+2021q3,10005,Legal Services,1
+2021q3,10006,Energy & Utilities,1
+2021q3,10006,Legal Services,1
+2021q3,10006,Real Estate (except coworking providers),1
+2021q3,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10007,Government,1
+2021q3,10007,Personal Services and Recreation,1
+2021q3,10007,"Technology, Advertising, Media, and Information",4
+2021q3,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10010,Financial Services and Insurance,2
+2021q3,10010,Real Estate (except coworking providers),1
+2021q3,10010,"Technology, Advertising, Media, and Information",1
+2021q3,10011,Financial Services and Insurance,3
+2021q3,10011,"Technology, Advertising, Media, and Information",5
+2021q3,10012,Financial Services and Insurance,1
+2021q3,10012,Retail,1
+2021q3,10012,"Technology, Advertising, Media, and Information",1
+2021q3,10013,Financial Services and Insurance,2
+2021q3,10013,Healthcare,3
+2021q3,10013,Real Estate (except coworking providers),1
+2021q3,10013,"Technology, Advertising, Media, and Information",3
+2021q3,10014,Financial Services and Insurance,2
+2021q3,10014,Transportation,1
+2021q3,10016,"Construction, Engineering and Architecture",2
+2021q3,10016,Coworking and Executive Suite Companies,1
+2021q3,10016,Financial Services and Insurance,1
+2021q3,10016,Legal Services,1
+2021q3,10016,Pharmaceuticals,1
+2021q3,10016,Real Estate (except coworking providers),1
+2021q3,10016,Retail,3
+2021q3,10016,"Technology, Advertising, Media, and Information",2
+2021q3,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2021q3,10017,Financial Services and Insurance,8
+2021q3,10017,Legal Services,2
+2021q3,10017,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2021q3,10017,Pharmaceuticals,1
+2021q3,10017,TBD,1
+2021q3,10017,"Technology, Advertising, Media, and Information",4
+2021q3,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),3
+2021q3,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10018,"Construction, Engineering and Architecture",1
+2021q3,10018,Financial Services and Insurance,2
+2021q3,10018,Retail,2
+2021q3,10018,TBD,3
+2021q3,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10019,Financial Services and Insurance,6
+2021q3,10020,Financial Services and Insurance,2
+2021q3,10020,Legal Services,1
+2021q3,10022,Financial Services and Insurance,14
+2021q3,10022,Legal Services,2
+2021q3,10022,Real Estate (except coworking providers),1
+2021q3,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10036,"Construction, Engineering and Architecture",1
+2021q3,10036,Education,1
+2021q3,10036,Energy & Utilities,1
+2021q3,10036,Financial Services and Insurance,5
+2021q3,10036,"Technology, Advertising, Media, and Information",4
+2021q3,10041,Financial Services and Insurance,1
+2021q3,10105,Financial Services and Insurance,1
+2021q3,10105,TBD,2
+2021q3,10106,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10106,Financial Services and Insurance,1
+2021q3,10110,"Construction, Engineering and Architecture",1
+2021q3,10111,Real Estate (except coworking providers),1
+2021q3,10118,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10122,Coworking and Executive Suite Companies,1
+2021q3,10123,"Technology, Advertising, Media, and Information",1
+2021q3,10151,Financial Services and Insurance,1
+2021q3,10153,Financial Services and Insurance,3
+2021q3,10165,Financial Services and Insurance,1
+2021q3,10166,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q3,10170,Legal Services,1
+2021q3,10175,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2021q3,10175,Transportation,1
+2021q3,10177,Coworking and Executive Suite Companies,1
+2021q3,10282,"Technology, Advertising, Media, and Information",1
+2021q4,10001,Education,1
+2021q4,10001,Financial Services and Insurance,1
+2021q4,10001,Personal Services and Recreation,1
+2021q4,10001,Pharmaceuticals,1
+2021q4,10001,Retail,1
+2021q4,10001,TBD,3
+2021q4,10001,"Technology, Advertising, Media, and Information",4
+2021q4,10002,"Technology, Advertising, Media, and Information",1
+2021q4,10003,Financial Services and Insurance,4
+2021q4,10003,Healthcare,1
+2021q4,10003,Retail,1
+2021q4,10003,"Technology, Advertising, Media, and Information",3
+2021q4,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q4,10004,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q4,10004,"Construction, Engineering and Architecture",1
+2021q4,10005,Legal Services,1
+2021q4,10005,"Technology, Advertising, Media, and Information",1
+2021q4,10006,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q4,10006,Financial Services and Insurance,1
+2021q4,10006,Government,1
+2021q4,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q4,10007,Financial Services and Insurance,1
+2021q4,10007,Government,2
+2021q4,10007,Healthcare,1
+2021q4,10007,"Technology, Advertising, Media, and Information",6
+2021q4,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q4,10010,TBD,2
+2021q4,10010,"Technology, Advertising, Media, and Information",2
+2021q4,10011,Financial Services and Insurance,1
+2021q4,10011,TBD,2
+2021q4,10011,"Technology, Advertising, Media, and Information",3
+2021q4,10012,Financial Services and Insurance,1
+2021q4,10012,"Technology, Advertising, Media, and Information",1
+2021q4,10013,"Construction, Engineering and Architecture",1
+2021q4,10013,Financial Services and Insurance,3
+2021q4,10013,Retail,1
+2021q4,10013,"Technology, Advertising, Media, and Information",1
+2021q4,10014,Financial Services and Insurance,2
+2021q4,10014,Legal Services,1
+2021q4,10014,"Technology, Advertising, Media, and Information",1
+2021q4,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2021q4,10016,"Construction, Engineering and Architecture",1
+2021q4,10016,Coworking and Executive Suite Companies,1
+2021q4,10016,Financial Services and Insurance,1
+2021q4,10016,Legal Services,1
+2021q4,10016,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2021q4,10016,Personal Services and Recreation,1
+2021q4,10016,Real Estate (except coworking providers),1
+2021q4,10016,TBD,1
+2021q4,10016,"Technology, Advertising, Media, and Information",2
+2021q4,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q4,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2021q4,10017,Energy & Utilities,1
+2021q4,10017,Financial Services and Insurance,8
+2021q4,10017,Legal Services,3
+2021q4,10017,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",2
+2021q4,10017,"Technology, Advertising, Media, and Information",1
+2021q4,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q4,10018,"Construction, Engineering and Architecture",1
+2021q4,10018,Financial Services and Insurance,1
+2021q4,10018,Government,1
+2021q4,10018,Legal Services,2
+2021q4,10018,Real Estate (except coworking providers),1
+2021q4,10018,Retail,4
+2021q4,10018,"Technology, Advertising, Media, and Information",2
+2021q4,10018,Transportation,1
+2021q4,10019,"Construction, Engineering and Architecture",1
+2021q4,10019,Financial Services and Insurance,7
+2021q4,10019,Government,1
+2021q4,10019,Legal Services,2
+2021q4,10019,Real Estate (except coworking providers),1
+2021q4,10020,Legal Services,1
+2021q4,10020,"Technology, Advertising, Media, and Information",1
+2021q4,10022,Financial Services and Insurance,13
+2021q4,10022,Healthcare,1
+2021q4,10022,Legal Services,1
+2021q4,10022,Real Estate (except coworking providers),2
+2021q4,10022,"Technology, Advertising, Media, and Information",2
+2021q4,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2021q4,10036,"Construction, Engineering and Architecture",1
+2021q4,10036,Financial Services and Insurance,7
+2021q4,10036,Government,1
+2021q4,10036,Legal Services,4
+2021q4,10036,TBD,2
+2021q4,10036,"Technology, Advertising, Media, and Information",4
+2021q4,10038,Coworking and Executive Suite Companies,1
+2021q4,10038,"Technology, Advertising, Media, and Information",1
+2021q4,10055,Financial Services and Insurance,1
+2021q4,10105,Financial Services and Insurance,1
+2021q4,10106,Financial Services and Insurance,1
+2021q4,10111,Financial Services and Insurance,1
+2021q4,10119,Financial Services and Insurance,1
+2021q4,10121,Personal Services and Recreation,1
+2021q4,10152,Financial Services and Insurance,2
+2021q4,10158,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q4,10165,Legal Services,1
+2021q4,10166,Financial Services and Insurance,1
+2021q4,10167,Financial Services and Insurance,1
+2021q4,10169,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2021q4,10169,Financial Services and Insurance,3
+2021q4,10169,Legal Services,2
+2021q4,10171,Financial Services and Insurance,3
+2021q4,10171,Real Estate (except coworking providers),1
+2021q4,10174,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2021q4,10271,Retail,1
+2021q4,10279,Government,1
+2021q4,10280,"Technology, Advertising, Media, and Information",1
+2021q4,10281,"Construction, Engineering and Architecture",1
+2021q4,10281,Financial Services and Insurance,1
+2022q1,10001,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q1,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10001,Energy & Utilities,1
+2022q1,10001,Financial Services and Insurance,1
+2022q1,10001,Retail,1
+2022q1,10001,"Technology, Advertising, Media, and Information",3
+2022q1,10003,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q1,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10003,Coworking and Executive Suite Companies,1
+2022q1,10003,Financial Services and Insurance,3
+2022q1,10003,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q1,10003,Retail,1
+2022q1,10003,"Technology, Advertising, Media, and Information",2
+2022q1,10004,Financial Services and Insurance,2
+2022q1,10004,Legal Services,1
+2022q1,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2022q1,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10005,Financial Services and Insurance,2
+2022q1,10005,Healthcare,1
+2022q1,10005,Legal Services,2
+2022q1,10005,"Technology, Advertising, Media, and Information",2
+2022q1,10006,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10006,"Construction, Engineering and Architecture",1
+2022q1,10006,Retail,1
+2022q1,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10007,Financial Services and Insurance,3
+2022q1,10007,Pharmaceuticals,1
+2022q1,10007,"Technology, Advertising, Media, and Information",5
+2022q1,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10010,Financial Services and Insurance,1
+2022q1,10010,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q1,10010,TBD,1
+2022q1,10010,"Technology, Advertising, Media, and Information",6
+2022q1,10011,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q1,10011,Financial Services and Insurance,1
+2022q1,10011,"Technology, Advertising, Media, and Information",2
+2022q1,10012,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10012,Education,1
+2022q1,10012,Retail,1
+2022q1,10013,Retail,1
+2022q1,10013,"Technology, Advertising, Media, and Information",2
+2022q1,10014,Financial Services and Insurance,1
+2022q1,10014,Retail,1
+2022q1,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q1,10016,"Construction, Engineering and Architecture",1
+2022q1,10016,Financial Services and Insurance,4
+2022q1,10016,Healthcare,1
+2022q1,10016,Real Estate (except coworking providers),1
+2022q1,10016,Retail,3
+2022q1,10016,"Technology, Advertising, Media, and Information",1
+2022q1,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2022q1,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10017,Energy & Utilities,1
+2022q1,10017,Financial Services and Insurance,10
+2022q1,10017,Government,1
+2022q1,10017,Healthcare,1
+2022q1,10017,Legal Services,3
+2022q1,10017,Pharmaceuticals,1
+2022q1,10017,Real Estate (except coworking providers),1
+2022q1,10017,"Technology, Advertising, Media, and Information",4
+2022q1,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2022q1,10018,"Construction, Engineering and Architecture",4
+2022q1,10018,Education,1
+2022q1,10018,Financial Services and Insurance,3
+2022q1,10018,Government,1
+2022q1,10018,Healthcare,4
+2022q1,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q1,10018,Retail,4
+2022q1,10018,TBD,1
+2022q1,10018,"Technology, Advertising, Media, and Information",3
+2022q1,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10019,Financial Services and Insurance,5
+2022q1,10019,Legal Services,2
+2022q1,10020,"Construction, Engineering and Architecture",1
+2022q1,10020,Financial Services and Insurance,1
+2022q1,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q1,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2022q1,10022,Financial Services and Insurance,22
+2022q1,10022,Legal Services,1
+2022q1,10022,Retail,1
+2022q1,10022,"Technology, Advertising, Media, and Information",2
+2022q1,10022,Transportation,1
+2022q1,10036,Education,2
+2022q1,10036,Financial Services and Insurance,5
+2022q1,10036,Retail,2
+2022q1,10036,"Technology, Advertising, Media, and Information",2
+2022q1,10038,Financial Services and Insurance,1
+2022q1,10038,Government,1
+2022q1,10055,Financial Services and Insurance,1
+2022q1,10065,Financial Services and Insurance,1
+2022q1,10119,"Construction, Engineering and Architecture",1
+2022q1,10165,Healthcare,1
+2022q1,10167,Financial Services and Insurance,1
+2022q1,10169,"Technology, Advertising, Media, and Information",1
+2022q1,10171,Financial Services and Insurance,1
+2022q1,10175,Energy & Utilities,1
+2022q1,10175,Financial Services and Insurance,2
+2022q1,10177,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q1,10177,Financial Services and Insurance,2
+2022q1,10178,Financial Services and Insurance,1
+2022q2,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q2,10001,"Construction, Engineering and Architecture",3
+2022q2,10001,Legal Services,5
+2022q2,10001,Real Estate (except coworking providers),1
+2022q2,10001,Retail,1
+2022q2,10001,TBD,1
+2022q2,10001,"Technology, Advertising, Media, and Information",8
+2022q2,10002,"Technology, Advertising, Media, and Information",1
+2022q2,10003,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q2,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10003,Financial Services and Insurance,3
+2022q2,10003,Personal Services and Recreation,1
+2022q2,10003,"Technology, Advertising, Media, and Information",7
+2022q2,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q2,10004,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10004,Financial Services and Insurance,1
+2022q2,10004,Government,1
+2022q2,10004,Legal Services,1
+2022q2,10004,Personal Services and Recreation,1
+2022q2,10004,"Technology, Advertising, Media, and Information",1
+2022q2,10005,"Construction, Engineering and Architecture",1
+2022q2,10006,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q2,10006,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10006,Financial Services and Insurance,1
+2022q2,10006,Legal Services,1
+2022q2,10006,"Technology, Advertising, Media, and Information",2
+2022q2,10007,Financial Services and Insurance,1
+2022q2,10007,Legal Services,1
+2022q2,10007,"Technology, Advertising, Media, and Information",2
+2022q2,10010,Financial Services and Insurance,2
+2022q2,10010,Real Estate (except coworking providers),1
+2022q2,10010,Retail,4
+2022q2,10010,"Technology, Advertising, Media, and Information",4
+2022q2,10011,Education,1
+2022q2,10011,Financial Services and Insurance,1
+2022q2,10011,Personal Services and Recreation,1
+2022q2,10011,Retail,1
+2022q2,10011,"Technology, Advertising, Media, and Information",1
+2022q2,10012,Energy & Utilities,1
+2022q2,10012,Financial Services and Insurance,5
+2022q2,10012,Retail,1
+2022q2,10012,"Technology, Advertising, Media, and Information",3
+2022q2,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10013,Financial Services and Insurance,1
+2022q2,10013,Real Estate (except coworking providers),1
+2022q2,10013,Retail,1
+2022q2,10013,"Technology, Advertising, Media, and Information",3
+2022q2,10014,Retail,1
+2022q2,10014,"Technology, Advertising, Media, and Information",1
+2022q2,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q2,10016,Financial Services and Insurance,1
+2022q2,10016,Government,1
+2022q2,10016,Healthcare,3
+2022q2,10016,Real Estate (except coworking providers),1
+2022q2,10016,"Technology, Advertising, Media, and Information",4
+2022q2,10017,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2022q2,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10017,Financial Services and Insurance,12
+2022q2,10017,Healthcare,2
+2022q2,10017,Legal Services,2
+2022q2,10017,Real Estate (except coworking providers),1
+2022q2,10017,Retail,1
+2022q2,10017,"Technology, Advertising, Media, and Information",5
+2022q2,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q2,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q2,10018,"Construction, Engineering and Architecture",2
+2022q2,10018,Financial Services and Insurance,4
+2022q2,10018,Healthcare,1
+2022q2,10018,Personal Services and Recreation,1
+2022q2,10018,Retail,6
+2022q2,10018,TBD,1
+2022q2,10018,"Technology, Advertising, Media, and Information",4
+2022q2,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10019,Education,1
+2022q2,10019,Energy & Utilities,1
+2022q2,10019,Financial Services and Insurance,6
+2022q2,10019,Legal Services,2
+2022q2,10019,Real Estate (except coworking providers),1
+2022q2,10019,"Technology, Advertising, Media, and Information",2
+2022q2,10020,Financial Services and Insurance,2
+2022q2,10020,Retail,1
+2022q2,10020,Transportation,1
+2022q2,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q2,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10022,Financial Services and Insurance,14
+2022q2,10022,Legal Services,1
+2022q2,10022,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q2,10022,Real Estate (except coworking providers),1
+2022q2,10022,Retail,2
+2022q2,10022,"Technology, Advertising, Media, and Information",1
+2022q2,10023,Financial Services and Insurance,1
+2022q2,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2022q2,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10036,Education,1
+2022q2,10036,Financial Services and Insurance,3
+2022q2,10036,Healthcare,1
+2022q2,10036,Legal Services,1
+2022q2,10036,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q2,10036,"Technology, Advertising, Media, and Information",5
+2022q2,10038,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10038,Pharmaceuticals,1
+2022q2,10041,Healthcare,1
+2022q2,10103,Financial Services and Insurance,2
+2022q2,10107,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10111,Financial Services and Insurance,2
+2022q2,10119,"Construction, Engineering and Architecture",1
+2022q2,10119,"Technology, Advertising, Media, and Information",2
+2022q2,10152,Financial Services and Insurance,2
+2022q2,10153,Financial Services and Insurance,5
+2022q2,10158,Legal Services,1
+2022q2,10166,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q2,10166,Financial Services and Insurance,1
+2022q2,10168,Coworking and Executive Suite Companies,1
+2022q2,10172,Financial Services and Insurance,3
+2022q2,10173,Financial Services and Insurance,2
+2022q2,10174,Legal Services,1
+2022q2,10271,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q2,10281,Financial Services and Insurance,2
+2022q3,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2022q3,10001,"Construction, Engineering and Architecture",1
+2022q3,10001,Financial Services and Insurance,4
+2022q3,10001,Retail,4
+2022q3,10001,"Technology, Advertising, Media, and Information",1
+2022q3,10003,Financial Services and Insurance,3
+2022q3,10003,Retail,3
+2022q3,10003,"Technology, Advertising, Media, and Information",3
+2022q3,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q3,10004,Coworking and Executive Suite Companies,1
+2022q3,10004,Education,1
+2022q3,10004,Financial Services and Insurance,1
+2022q3,10004,Government,1
+2022q3,10004,Healthcare,1
+2022q3,10004,"Technology, Advertising, Media, and Information",1
+2022q3,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q3,10005,"Construction, Engineering and Architecture",1
+2022q3,10005,Coworking and Executive Suite Companies,1
+2022q3,10005,Education,1
+2022q3,10005,Healthcare,1
+2022q3,10005,Legal Services,2
+2022q3,10005,"Technology, Advertising, Media, and Information",2
+2022q3,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10007,Financial Services and Insurance,1
+2022q3,10007,Legal Services,1
+2022q3,10007,"Technology, Advertising, Media, and Information",1
+2022q3,10010,Financial Services and Insurance,3
+2022q3,10010,Healthcare,1
+2022q3,10010,Retail,2
+2022q3,10010,TBD,3
+2022q3,10010,"Technology, Advertising, Media, and Information",2
+2022q3,10011,Financial Services and Insurance,3
+2022q3,10011,TBD,1
+2022q3,10012,Financial Services and Insurance,2
+2022q3,10012,Healthcare,1
+2022q3,10012,Retail,2
+2022q3,10012,TBD,1
+2022q3,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10013,Financial Services and Insurance,1
+2022q3,10013,"Technology, Advertising, Media, and Information",1
+2022q3,10014,Energy & Utilities,1
+2022q3,10014,Financial Services and Insurance,1
+2022q3,10014,"Technology, Advertising, Media, and Information",1
+2022q3,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q3,10016,"Construction, Engineering and Architecture",1
+2022q3,10016,Financial Services and Insurance,2
+2022q3,10016,Legal Services,1
+2022q3,10016,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q3,10016,Pharmaceuticals,1
+2022q3,10016,Real Estate (except coworking providers),1
+2022q3,10016,Retail,2
+2022q3,10016,TBD,1
+2022q3,10016,"Technology, Advertising, Media, and Information",4
+2022q3,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10017,"Construction, Engineering and Architecture",1
+2022q3,10017,Financial Services and Insurance,8
+2022q3,10017,Legal Services,3
+2022q3,10017,Retail,1
+2022q3,10017,"Technology, Advertising, Media, and Information",1
+2022q3,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2022q3,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10018,Financial Services and Insurance,3
+2022q3,10018,Legal Services,1
+2022q3,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q3,10018,Retail,6
+2022q3,10018,TBD,2
+2022q3,10018,"Technology, Advertising, Media, and Information",1
+2022q3,10019,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q3,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q3,10019,Financial Services and Insurance,7
+2022q3,10019,Healthcare,1
+2022q3,10019,Legal Services,1
+2022q3,10019,Personal Services and Recreation,1
+2022q3,10019,Real Estate (except coworking providers),1
+2022q3,10019,TBD,1
+2022q3,10019,"Technology, Advertising, Media, and Information",2
+2022q3,10020,Financial Services and Insurance,1
+2022q3,10020,Legal Services,1
+2022q3,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q3,10022,"Construction, Engineering and Architecture",1
+2022q3,10022,Financial Services and Insurance,16
+2022q3,10022,Legal Services,5
+2022q3,10022,Real Estate (except coworking providers),1
+2022q3,10022,Retail,1
+2022q3,10022,TBD,1
+2022q3,10022,"Technology, Advertising, Media, and Information",1
+2022q3,10023,Financial Services and Insurance,1
+2022q3,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q3,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10036,Energy & Utilities,1
+2022q3,10036,Financial Services and Insurance,3
+2022q3,10036,Personal Services and Recreation,1
+2022q3,10036,Retail,1
+2022q3,10036,TBD,1
+2022q3,10036,"Technology, Advertising, Media, and Information",1
+2022q3,10038,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q3,10038,Financial Services and Insurance,1
+2022q3,10038,Government,1
+2022q3,10038,TBD,1
+2022q3,10080,Financial Services and Insurance,1
+2022q3,10080,Government,1
+2022q3,10103,Financial Services and Insurance,1
+2022q3,10105,Financial Services and Insurance,1
+2022q3,10105,Real Estate (except coworking providers),1
+2022q3,10111,Financial Services and Insurance,1
+2022q3,10119,Legal Services,1
+2022q3,10119,Real Estate (except coworking providers),1
+2022q3,10152,Financial Services and Insurance,4
+2022q3,10153,Financial Services and Insurance,2
+2022q3,10165,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10165,Financial Services and Insurance,1
+2022q3,10166,Financial Services and Insurance,1
+2022q3,10166,"Technology, Advertising, Media, and Information",1
+2022q3,10167,Financial Services and Insurance,1
+2022q3,10172,Financial Services and Insurance,1
+2022q3,10173,Financial Services and Insurance,2
+2022q3,10174,Financial Services and Insurance,1
+2022q3,10175,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10175,"Technology, Advertising, Media, and Information",1
+2022q3,10177,Financial Services and Insurance,1
+2022q3,10177,Personal Services and Recreation,1
+2022q3,10177,"Technology, Advertising, Media, and Information",1
+2022q3,10271,Government,1
+2022q3,10281,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q3,10281,Financial Services and Insurance,1
+2022q3,10285,Legal Services,1
+2022q3,10285,Retail,1
+2022q4,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2022q4,10001,Coworking and Executive Suite Companies,1
+2022q4,10001,Energy & Utilities,2
+2022q4,10001,Financial Services and Insurance,2
+2022q4,10001,Real Estate (except coworking providers),1
+2022q4,10001,Retail,3
+2022q4,10001,"Technology, Advertising, Media, and Information",5
+2022q4,10003,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2022q4,10003,Coworking and Executive Suite Companies,1
+2022q4,10003,Education,1
+2022q4,10003,Financial Services and Insurance,1
+2022q4,10003,"Technology, Advertising, Media, and Information",3
+2022q4,10004,Education,1
+2022q4,10004,Financial Services and Insurance,1
+2022q4,10004,Government,1
+2022q4,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q4,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q4,10005,"Construction, Engineering and Architecture",1
+2022q4,10005,Financial Services and Insurance,1
+2022q4,10005,"Technology, Advertising, Media, and Information",1
+2022q4,10006,Financial Services and Insurance,1
+2022q4,10007,Financial Services and Insurance,3
+2022q4,10007,"Technology, Advertising, Media, and Information",5
+2022q4,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q4,10010,"Construction, Engineering and Architecture",1
+2022q4,10010,Financial Services and Insurance,2
+2022q4,10010,Real Estate (except coworking providers),1
+2022q4,10010,Retail,1
+2022q4,10010,TBD,2
+2022q4,10010,"Technology, Advertising, Media, and Information",3
+2022q4,10011,Financial Services and Insurance,1
+2022q4,10011,Retail,1
+2022q4,10011,"Technology, Advertising, Media, and Information",1
+2022q4,10012,Retail,2
+2022q4,10012,"Technology, Advertising, Media, and Information",2
+2022q4,10013,Education,1
+2022q4,10013,Retail,1
+2022q4,10014,"Construction, Engineering and Architecture",1
+2022q4,10014,Financial Services and Insurance,1
+2022q4,10014,Retail,2
+2022q4,10014,TBD,1
+2022q4,10014,"Technology, Advertising, Media, and Information",2
+2022q4,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q4,10016,Legal Services,1
+2022q4,10016,Retail,2
+2022q4,10016,"Technology, Advertising, Media, and Information",4
+2022q4,10017,"Construction, Engineering and Architecture",2
+2022q4,10017,Financial Services and Insurance,7
+2022q4,10017,Government,1
+2022q4,10017,Retail,2
+2022q4,10017,TBD,1
+2022q4,10017,"Technology, Advertising, Media, and Information",1
+2022q4,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),5
+2022q4,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q4,10018,Personal Services and Recreation,2
+2022q4,10018,Retail,3
+2022q4,10018,"Technology, Advertising, Media, and Information",7
+2022q4,10018,Transportation,1
+2022q4,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2022q4,10019,Financial Services and Insurance,12
+2022q4,10019,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2022q4,10019,"Technology, Advertising, Media, and Information",1
+2022q4,10020,Legal Services,2
+2022q4,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q4,10022,Financial Services and Insurance,9
+2022q4,10022,Healthcare,1
+2022q4,10022,Legal Services,2
+2022q4,10022,Real Estate (except coworking providers),2
+2022q4,10022,Retail,3
+2022q4,10022,Transportation,1
+2022q4,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q4,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2022q4,10036,"Construction, Engineering and Architecture",1
+2022q4,10036,Financial Services and Insurance,2
+2022q4,10036,Healthcare,2
+2022q4,10036,Legal Services,1
+2022q4,10036,Retail,2
+2022q4,10036,"Technology, Advertising, Media, and Information",1
+2022q4,10065,Financial Services and Insurance,1
+2022q4,10103,Financial Services and Insurance,1
+2022q4,10105,Financial Services and Insurance,1
+2022q4,10105,Healthcare,1
+2022q4,10106,Financial Services and Insurance,1
+2022q4,10111,Financial Services and Insurance,1
+2022q4,10118,Transportation,1
+2022q4,10119,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q4,10152,Financial Services and Insurance,3
+2022q4,10152,Government,1
+2022q4,10166,Financial Services and Insurance,1
+2022q4,10169,"Technology, Advertising, Media, and Information",1
+2022q4,10171,Financial Services and Insurance,2
+2022q4,10172,Financial Services and Insurance,1
+2022q4,10172,Real Estate (except coworking providers),1
+2022q4,10178,Financial Services and Insurance,1
+2022q4,10271,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2022q4,10281,Real Estate (except coworking providers),1
+2023q1,10001,Education,1
+2023q1,10001,Financial Services and Insurance,5
+2023q1,10001,Legal Services,1
+2023q1,10001,TBD,2
+2023q1,10001,"Technology, Advertising, Media, and Information",3
+2023q1,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q1,10003,Financial Services and Insurance,1
+2023q1,10003,"Technology, Advertising, Media, and Information",2
+2023q1,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2023q1,10004,Education,1
+2023q1,10004,Financial Services and Insurance,1
+2023q1,10004,Healthcare,1
+2023q1,10004,"Technology, Advertising, Media, and Information",1
+2023q1,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q1,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q1,10005,Energy & Utilities,1
+2023q1,10005,Legal Services,2
+2023q1,10006,Legal Services,2
+2023q1,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q1,10007,Financial Services and Insurance,3
+2023q1,10007,Legal Services,1
+2023q1,10007,Pharmaceuticals,1
+2023q1,10007,"Technology, Advertising, Media, and Information",2
+2023q1,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2023q1,10010,"Construction, Engineering and Architecture",1
+2023q1,10010,Financial Services and Insurance,1
+2023q1,10010,"Technology, Advertising, Media, and Information",5
+2023q1,10011,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q1,10011,Personal Services and Recreation,1
+2023q1,10011,Real Estate (except coworking providers),1
+2023q1,10011,Retail,1
+2023q1,10012,Retail,1
+2023q1,10012,"Technology, Advertising, Media, and Information",2
+2023q1,10013,"Construction, Engineering and Architecture",1
+2023q1,10013,Financial Services and Insurance,1
+2023q1,10013,Legal Services,1
+2023q1,10013,Retail,1
+2023q1,10013,"Technology, Advertising, Media, and Information",2
+2023q1,10014,Financial Services and Insurance,1
+2023q1,10014,"Technology, Advertising, Media, and Information",2
+2023q1,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q1,10016,"Construction, Engineering and Architecture",1
+2023q1,10016,Financial Services and Insurance,4
+2023q1,10016,Legal Services,2
+2023q1,10016,Personal Services and Recreation,1
+2023q1,10016,Retail,1
+2023q1,10016,"Technology, Advertising, Media, and Information",4
+2023q1,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q1,10017,Coworking and Executive Suite Companies,1
+2023q1,10017,Energy & Utilities,1
+2023q1,10017,Financial Services and Insurance,2
+2023q1,10017,Government,3
+2023q1,10017,Healthcare,1
+2023q1,10017,Legal Services,1
+2023q1,10017,Personal Services and Recreation,1
+2023q1,10017,Real Estate (except coworking providers),1
+2023q1,10017,"Technology, Advertising, Media, and Information",2
+2023q1,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),4
+2023q1,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q1,10018,"Construction, Engineering and Architecture",2
+2023q1,10018,Financial Services and Insurance,3
+2023q1,10018,Healthcare,1
+2023q1,10018,Pharmaceuticals,1
+2023q1,10018,Retail,2
+2023q1,10018,TBD,2
+2023q1,10018,"Technology, Advertising, Media, and Information",1
+2023q1,10019,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2023q1,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q1,10019,Coworking and Executive Suite Companies,1
+2023q1,10019,Financial Services and Insurance,6
+2023q1,10019,Legal Services,2
+2023q1,10019,TBD,1
+2023q1,10019,"Technology, Advertising, Media, and Information",1
+2023q1,10020,Financial Services and Insurance,1
+2023q1,10020,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q1,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q1,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q1,10022,Energy & Utilities,1
+2023q1,10022,Financial Services and Insurance,11
+2023q1,10022,Legal Services,3
+2023q1,10022,Real Estate (except coworking providers),1
+2023q1,10022,Retail,1
+2023q1,10022,"Technology, Advertising, Media, and Information",1
+2023q1,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q1,10036,"Construction, Engineering and Architecture",1
+2023q1,10036,Education,1
+2023q1,10036,Financial Services and Insurance,6
+2023q1,10036,Personal Services and Recreation,1
+2023q1,10036,Retail,2
+2023q1,10036,TBD,2
+2023q1,10036,"Technology, Advertising, Media, and Information",4
+2023q1,10038,Financial Services and Insurance,1
+2023q1,10041,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q1,10041,Retail,1
+2023q1,10105,Legal Services,1
+2023q1,10118,"Construction, Engineering and Architecture",1
+2023q1,10118,Retail,1
+2023q1,10118,TBD,1
+2023q1,10152,Financial Services and Insurance,1
+2023q1,10153,Financial Services and Insurance,2
+2023q1,10165,Financial Services and Insurance,1
+2023q1,10166,Government,1
+2023q1,10174,Financial Services and Insurance,1
+2023q1,10178,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q1,10271,"Construction, Engineering and Architecture",1
+2023q1,10281,Legal Services,1
+2023q2,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q2,10001,"Construction, Engineering and Architecture",3
+2023q2,10001,Healthcare,1
+2023q2,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q2,10001,Personal Services and Recreation,2
+2023q2,10001,Retail,1
+2023q2,10001,"Technology, Advertising, Media, and Information",4
+2023q2,10003,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q2,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q2,10003,Healthcare,1
+2023q2,10003,"Technology, Advertising, Media, and Information",2
+2023q2,10004,"Construction, Engineering and Architecture",1
+2023q2,10005,Education,1
+2023q2,10005,TBD,1
+2023q2,10005,"Technology, Advertising, Media, and Information",1
+2023q2,10006,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q2,10007,Healthcare,1
+2023q2,10007,TBD,1
+2023q2,10007,"Technology, Advertising, Media, and Information",1
+2023q2,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q2,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q2,10010,Financial Services and Insurance,1
+2023q2,10010,Retail,2
+2023q2,10010,TBD,4
+2023q2,10010,"Technology, Advertising, Media, and Information",1
+2023q2,10011,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q2,10011,Financial Services and Insurance,3
+2023q2,10011,"Technology, Advertising, Media, and Information",1
+2023q2,10011,Transportation,1
+2023q2,10012,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q2,10012,Healthcare,1
+2023q2,10012,Personal Services and Recreation,1
+2023q2,10012,Retail,1
+2023q2,10012,"Technology, Advertising, Media, and Information",1
+2023q2,10013,Financial Services and Insurance,1
+2023q2,10013,"Technology, Advertising, Media, and Information",2
+2023q2,10013,Unclassifiable,1
+2023q2,10014,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q2,10014,Energy & Utilities,1
+2023q2,10014,Financial Services and Insurance,1
+2023q2,10014,"Technology, Advertising, Media, and Information",1
+2023q2,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2023q2,10016,Financial Services and Insurance,1
+2023q2,10016,Healthcare,1
+2023q2,10016,Retail,1
+2023q2,10016,TBD,2
+2023q2,10016,"Technology, Advertising, Media, and Information",2
+2023q2,10016,Unclassifiable,1
+2023q2,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2023q2,10017,Energy & Utilities,1
+2023q2,10017,Financial Services and Insurance,11
+2023q2,10017,Government,1
+2023q2,10017,Healthcare,1
+2023q2,10017,Legal Services,2
+2023q2,10017,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q2,10017,Real Estate (except coworking providers),1
+2023q2,10017,Retail,2
+2023q2,10017,"Technology, Advertising, Media, and Information",1
+2023q2,10017,Transportation,1
+2023q2,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),4
+2023q2,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q2,10018,"Construction, Engineering and Architecture",1
+2023q2,10018,Financial Services and Insurance,2
+2023q2,10018,Retail,6
+2023q2,10018,TBD,4
+2023q2,10018,"Technology, Advertising, Media, and Information",3
+2023q2,10019,Financial Services and Insurance,3
+2023q2,10019,Legal Services,1
+2023q2,10019,"Technology, Advertising, Media, and Information",1
+2023q2,10020,Financial Services and Insurance,2
+2023q2,10020,Retail,1
+2023q2,10020,"Technology, Advertising, Media, and Information",1
+2023q2,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q2,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2023q2,10022,Energy & Utilities,1
+2023q2,10022,Financial Services and Insurance,14
+2023q2,10022,Legal Services,4
+2023q2,10022,Retail,2
+2023q2,10022,TBD,1
+2023q2,10022,"Technology, Advertising, Media, and Information",1
+2023q2,10036,Education,1
+2023q2,10036,Energy & Utilities,1
+2023q2,10036,Financial Services and Insurance,5
+2023q2,10036,Legal Services,3
+2023q2,10036,Real Estate (except coworking providers),2
+2023q2,10036,Retail,1
+2023q2,10036,TBD,1
+2023q2,10036,"Technology, Advertising, Media, and Information",3
+2023q2,10036,Unclassifiable,1
+2023q2,10038,"Construction, Engineering and Architecture",1
+2023q2,10038,Financial Services and Insurance,1
+2023q2,10038,Government,1
+2023q2,10038,Legal Services,1
+2023q2,10080,Financial Services and Insurance,1
+2023q2,10105,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q2,10111,Retail,1
+2023q2,10111,Unclassifiable,1
+2023q2,10112,Legal Services,1
+2023q2,10119,Financial Services and Insurance,2
+2023q2,10119,"Technology, Advertising, Media, and Information",2
+2023q2,10122,"Construction, Engineering and Architecture",1
+2023q2,10152,Financial Services and Insurance,1
+2023q2,10153,Financial Services and Insurance,1
+2023q2,10155,Financial Services and Insurance,1
+2023q2,10165,Legal Services,1
+2023q2,10166,Legal Services,1
+2023q2,10167,Financial Services and Insurance,2
+2023q2,10172,Financial Services and Insurance,1
+2023q2,10172,Real Estate (except coworking providers),1
+2023q2,10173,"Construction, Engineering and Architecture",1
+2023q2,10176,"Agriculture, Forestry, Fishing, Metal & Mineral Mining",1
+2023q2,10176,Real Estate (except coworking providers),1
+2023q2,10271,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q2,10271,Legal Services,1
+2023q3,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q3,10001,"Construction, Engineering and Architecture",1
+2023q3,10001,Financial Services and Insurance,1
+2023q3,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q3,10001,Personal Services and Recreation,2
+2023q3,10001,Retail,1
+2023q3,10001,TBD,1
+2023q3,10001,"Technology, Advertising, Media, and Information",3
+2023q3,10003,Education,1
+2023q3,10003,Financial Services and Insurance,1
+2023q3,10003,"Technology, Advertising, Media, and Information",1
+2023q3,10004,Financial Services and Insurance,1
+2023q3,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q3,10005,Legal Services,1
+2023q3,10005,"Technology, Advertising, Media, and Information",2
+2023q3,10006,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q3,10006,Legal Services,2
+2023q3,10007,Financial Services and Insurance,3
+2023q3,10007,Government,1
+2023q3,10007,Pharmaceuticals,1
+2023q3,10007,"Technology, Advertising, Media, and Information",1
+2023q3,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q3,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q3,10010,Financial Services and Insurance,3
+2023q3,10010,Personal Services and Recreation,1
+2023q3,10010,Retail,1
+2023q3,10010,TBD,1
+2023q3,10010,"Technology, Advertising, Media, and Information",3
+2023q3,10011,Financial Services and Insurance,1
+2023q3,10011,Personal Services and Recreation,1
+2023q3,10011,TBD,2
+2023q3,10011,"Technology, Advertising, Media, and Information",2
+2023q3,10012,Retail,1
+2023q3,10012,"Technology, Advertising, Media, and Information",1
+2023q3,10013,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2023q3,10013,Healthcare,1
+2023q3,10013,Real Estate (except coworking providers),1
+2023q3,10013,"Technology, Advertising, Media, and Information",2
+2023q3,10014,TBD,1
+2023q3,10014,"Technology, Advertising, Media, and Information",2
+2023q3,10016,"Construction, Engineering and Architecture",2
+2023q3,10016,Financial Services and Insurance,5
+2023q3,10016,Pharmaceuticals,1
+2023q3,10016,Retail,2
+2023q3,10016,TBD,1
+2023q3,10016,"Technology, Advertising, Media, and Information",2
+2023q3,10016,Transportation,1
+2023q3,10017,Energy & Utilities,1
+2023q3,10017,Financial Services and Insurance,7
+2023q3,10017,Government,2
+2023q3,10017,Legal Services,4
+2023q3,10017,Personal Services and Recreation,1
+2023q3,10017,Real Estate (except coworking providers),2
+2023q3,10017,"Technology, Advertising, Media, and Information",1
+2023q3,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2023q3,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q3,10018,"Construction, Engineering and Architecture",1
+2023q3,10018,Financial Services and Insurance,5
+2023q3,10018,Healthcare,1
+2023q3,10018,Legal Services,1
+2023q3,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q3,10018,Retail,7
+2023q3,10018,Transportation,2
+2023q3,10019,Financial Services and Insurance,10
+2023q3,10019,Legal Services,1
+2023q3,10019,Personal Services and Recreation,1
+2023q3,10019,Real Estate (except coworking providers),1
+2023q3,10019,TBD,1
+2023q3,10019,"Technology, Advertising, Media, and Information",1
+2023q3,10020,Financial Services and Insurance,4
+2023q3,10020,Legal Services,1
+2023q3,10020,Real Estate (except coworking providers),1
+2023q3,10020,TBD,1
+2023q3,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q3,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q3,10022,"Construction, Engineering and Architecture",1
+2023q3,10022,Financial Services and Insurance,14
+2023q3,10022,Government,1
+2023q3,10022,Healthcare,2
+2023q3,10022,Legal Services,1
+2023q3,10022,Real Estate (except coworking providers),3
+2023q3,10022,Retail,2
+2023q3,10022,"Technology, Advertising, Media, and Information",3
+2023q3,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q3,10036,Financial Services and Insurance,1
+2023q3,10036,Healthcare,2
+2023q3,10036,Legal Services,3
+2023q3,10036,Real Estate (except coworking providers),1
+2023q3,10036,"Technology, Advertising, Media, and Information",2
+2023q3,10038,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2023q3,10038,Financial Services and Insurance,1
+2023q3,10038,Legal Services,1
+2023q3,10038,TBD,1
+2023q3,10038,"Technology, Advertising, Media, and Information",1
+2023q3,10080,"Technology, Advertising, Media, and Information",1
+2023q3,10111,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q3,10111,"Technology, Advertising, Media, and Information",1
+2023q3,10112,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q3,10118,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q3,10118,"Construction, Engineering and Architecture",1
+2023q3,10118,Retail,1
+2023q3,10118,TBD,1
+2023q3,10118,"Technology, Advertising, Media, and Information",1
+2023q3,10119,TBD,1
+2023q3,10122,Healthcare,1
+2023q3,10122,Legal Services,4
+2023q3,10122,"Technology, Advertising, Media, and Information",1
+2023q3,10151,Financial Services and Insurance,1
+2023q3,10152,Financial Services and Insurance,1
+2023q3,10153,Financial Services and Insurance,1
+2023q3,10153,TBD,1
+2023q3,10165,Retail,1
+2023q3,10166,Financial Services and Insurance,1
+2023q3,10167,Financial Services and Insurance,1
+2023q3,10169,Financial Services and Insurance,1
+2023q3,10171,Personal Services and Recreation,1
+2023q3,10172,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q3,10176,Legal Services,1
+2023q3,10178,Financial Services and Insurance,1
+2023q3,10178,TBD,1
+2023q3,10271,Financial Services and Insurance,2
+2023q3,10271,Retail,1
+2023q3,10271,TBD,2
+2023q3,10281,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q4,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q4,10001,"Construction, Engineering and Architecture",1
+2023q4,10001,Financial Services and Insurance,1
+2023q4,10001,Retail,4
+2023q4,10001,TBD,3
+2023q4,10001,"Technology, Advertising, Media, and Information",1
+2023q4,10003,Retail,1
+2023q4,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q4,10004,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10004,Financial Services and Insurance,1
+2023q4,10004,Government,2
+2023q4,10004,TBD,1
+2023q4,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10005,"Construction, Engineering and Architecture",1
+2023q4,10005,Coworking and Executive Suite Companies,1
+2023q4,10005,Healthcare,1
+2023q4,10005,Legal Services,2
+2023q4,10005,"Technology, Advertising, Media, and Information",2
+2023q4,10006,Financial Services and Insurance,1
+2023q4,10006,Legal Services,1
+2023q4,10006,TBD,1
+2023q4,10007,Financial Services and Insurance,1
+2023q4,10007,Legal Services,1
+2023q4,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10010,Education,1
+2023q4,10010,Financial Services and Insurance,3
+2023q4,10010,Retail,2
+2023q4,10010,TBD,1
+2023q4,10010,"Technology, Advertising, Media, and Information",1
+2023q4,10011,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10011,Healthcare,1
+2023q4,10011,"Technology, Advertising, Media, and Information",3
+2023q4,10012,Retail,1
+2023q4,10012,"Technology, Advertising, Media, and Information",2
+2023q4,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10013,Retail,1
+2023q4,10013,TBD,1
+2023q4,10013,"Technology, Advertising, Media, and Information",2
+2023q4,10014,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10014,Legal Services,1
+2023q4,10014,Real Estate (except coworking providers),1
+2023q4,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q4,10016,Financial Services and Insurance,1
+2023q4,10016,Legal Services,1
+2023q4,10016,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q4,10016,TBD,4
+2023q4,10016,"Technology, Advertising, Media, and Information",6
+2023q4,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q4,10017,Energy & Utilities,1
+2023q4,10017,Financial Services and Insurance,3
+2023q4,10017,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2023q4,10017,Real Estate (except coworking providers),1
+2023q4,10017,Retail,4
+2023q4,10017,TBD,2
+2023q4,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q4,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10018,Financial Services and Insurance,1
+2023q4,10018,Real Estate (except coworking providers),1
+2023q4,10018,Retail,5
+2023q4,10018,TBD,4
+2023q4,10018,"Technology, Advertising, Media, and Information",2
+2023q4,10019,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2023q4,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10019,Financial Services and Insurance,9
+2023q4,10019,Legal Services,3
+2023q4,10020,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2023q4,10020,Financial Services and Insurance,2
+2023q4,10020,Legal Services,1
+2023q4,10020,Pharmaceuticals,1
+2023q4,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2023q4,10022,Financial Services and Insurance,10
+2023q4,10022,Healthcare,2
+2023q4,10022,Legal Services,4
+2023q4,10022,Real Estate (except coworking providers),3
+2023q4,10022,Retail,1
+2023q4,10022,TBD,1
+2023q4,10022,"Technology, Advertising, Media, and Information",1
+2023q4,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2023q4,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2023q4,10036,Financial Services and Insurance,3
+2023q4,10036,Healthcare,1
+2023q4,10036,Legal Services,4
+2023q4,10036,Retail,2
+2023q4,10036,TBD,2
+2023q4,10036,"Technology, Advertising, Media, and Information",2
+2023q4,10038,Government,1
+2023q4,10038,"Technology, Advertising, Media, and Information",2
+2023q4,10055,TBD,1
+2023q4,10080,Financial Services and Insurance,2
+2023q4,10104,Legal Services,1
+2023q4,10105,Legal Services,1
+2023q4,10112,Legal Services,1
+2023q4,10112,"Technology, Advertising, Media, and Information",1
+2023q4,10118,"Technology, Advertising, Media, and Information",1
+2023q4,10119,Financial Services and Insurance,1
+2023q4,10158,Legal Services,1
+2023q4,10166,Financial Services and Insurance,1
+2023q4,10166,Legal Services,1
+2023q4,10167,Financial Services and Insurance,1
+2023q4,10169,Legal Services,1
+2023q4,10172,Financial Services and Insurance,1
+2023q4,10172,TBD,1
+2023q4,10176,"Construction, Engineering and Architecture",1
+2023q4,10271,Financial Services and Insurance,1
+2023q4,10279,Education,1
+2023q4,10281,Financial Services and Insurance,1
+2024q1,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10001,"Construction, Engineering and Architecture",2
+2024q1,10001,Financial Services and Insurance,4
+2024q1,10001,Legal Services,1
+2024q1,10001,Retail,2
+2024q1,10001,TBD,3
+2024q1,10001,"Technology, Advertising, Media, and Information",3
+2024q1,10003,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10003,Financial Services and Insurance,2
+2024q1,10003,Healthcare,1
+2024q1,10003,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q1,10003,Personal Services and Recreation,1
+2024q1,10003,Retail,1
+2024q1,10003,TBD,1
+2024q1,10003,"Technology, Advertising, Media, and Information",2
+2024q1,10004,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10004,Energy & Utilities,1
+2024q1,10004,Financial Services and Insurance,1
+2024q1,10004,Government,1
+2024q1,10004,Legal Services,1
+2024q1,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10005,"Construction, Engineering and Architecture",2
+2024q1,10005,Education,1
+2024q1,10005,Financial Services and Insurance,1
+2024q1,10005,Healthcare,1
+2024q1,10005,Legal Services,1
+2024q1,10005,Retail,2
+2024q1,10005,"Technology, Advertising, Media, and Information",1
+2024q1,10006,Financial Services and Insurance,1
+2024q1,10006,Legal Services,1
+2024q1,10006,TBD,1
+2024q1,10007,Financial Services and Insurance,2
+2024q1,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10010,Financial Services and Insurance,2
+2024q1,10010,TBD,4
+2024q1,10010,"Technology, Advertising, Media, and Information",4
+2024q1,10011,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q1,10011,Financial Services and Insurance,3
+2024q1,10011,Retail,1
+2024q1,10012,"Technology, Advertising, Media, and Information",1
+2024q1,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10013,Retail,1
+2024q1,10013,"Technology, Advertising, Media, and Information",1
+2024q1,10014,"Technology, Advertising, Media, and Information",1
+2024q1,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10016,Financial Services and Insurance,4
+2024q1,10016,Legal Services,2
+2024q1,10016,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q1,10016,Retail,5
+2024q1,10016,TBD,2
+2024q1,10016,"Technology, Advertising, Media, and Information",5
+2024q1,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2024q1,10017,"Construction, Engineering and Architecture",1
+2024q1,10017,Financial Services and Insurance,2
+2024q1,10017,Government,1
+2024q1,10017,Legal Services,2
+2024q1,10017,Real Estate (except coworking providers),4
+2024q1,10017,Retail,1
+2024q1,10017,TBD,6
+2024q1,10017,"Technology, Advertising, Media, and Information",4
+2024q1,10017,Transportation,1
+2024q1,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2024q1,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10018,"Construction, Engineering and Architecture",1
+2024q1,10018,Financial Services and Insurance,5
+2024q1,10018,Personal Services and Recreation,2
+2024q1,10018,Retail,3
+2024q1,10018,TBD,4
+2024q1,10018,"Technology, Advertising, Media, and Information",2
+2024q1,10019,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10019,Financial Services and Insurance,6
+2024q1,10019,Legal Services,4
+2024q1,10019,Retail,1
+2024q1,10019,TBD,1
+2024q1,10019,"Technology, Advertising, Media, and Information",6
+2024q1,10020,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10020,Financial Services and Insurance,2
+2024q1,10020,Real Estate (except coworking providers),1
+2024q1,10020,TBD,1
+2024q1,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10022,Energy & Utilities,1
+2024q1,10022,Financial Services and Insurance,16
+2024q1,10022,Healthcare,1
+2024q1,10022,Legal Services,1
+2024q1,10022,Retail,1
+2024q1,10022,TBD,5
+2024q1,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q1,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q1,10036,Coworking and Executive Suite Companies,1
+2024q1,10036,Financial Services and Insurance,7
+2024q1,10036,Legal Services,2
+2024q1,10036,Retail,1
+2024q1,10036,TBD,6
+2024q1,10036,"Technology, Advertising, Media, and Information",3
+2024q1,10038,Retail,1
+2024q1,10055,Financial Services and Insurance,1
+2024q1,10104,Legal Services,1
+2024q1,10105,Financial Services and Insurance,1
+2024q1,10107,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10107,Financial Services and Insurance,1
+2024q1,10111,Legal Services,1
+2024q1,10118,Financial Services and Insurance,1
+2024q1,10118,"Technology, Advertising, Media, and Information",1
+2024q1,10119,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10119,"Construction, Engineering and Architecture",1
+2024q1,10119,Financial Services and Insurance,1
+2024q1,10151,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10152,Financial Services and Insurance,1
+2024q1,10152,TBD,1
+2024q1,10165,Financial Services and Insurance,1
+2024q1,10165,Retail,1
+2024q1,10166,Financial Services and Insurance,2
+2024q1,10169,TBD,1
+2024q1,10172,Financial Services and Insurance,1
+2024q1,10173,Financial Services and Insurance,1
+2024q1,10176,"Construction, Engineering and Architecture",1
+2024q1,10176,"Technology, Advertising, Media, and Information",1
+2024q1,10271,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q1,10271,"Construction, Engineering and Architecture",1
+2024q1,10271,TBD,2
+2024q1,10279,TBD,1
+2024q1,10280,Education,1
+2024q1,10280,"Technology, Advertising, Media, and Information",1
+2024q1,10285,Financial Services and Insurance,1
+2024q2,10001,"Construction, Engineering and Architecture",3
+2024q2,10001,Financial Services and Insurance,10
+2024q2,10001,Government,1
+2024q2,10001,Legal Services,2
+2024q2,10001,Personal Services and Recreation,4
+2024q2,10001,Pharmaceuticals,1
+2024q2,10001,Real Estate (except coworking providers),1
+2024q2,10001,TBD,4
+2024q2,10001,"Technology, Advertising, Media, and Information",2
+2024q2,10003,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q2,10003,Coworking and Executive Suite Companies,1
+2024q2,10003,Financial Services and Insurance,5
+2024q2,10003,Personal Services and Recreation,1
+2024q2,10003,Retail,1
+2024q2,10003,TBD,1
+2024q2,10003,"Technology, Advertising, Media, and Information",4
+2024q2,10004,"Construction, Engineering and Architecture",1
+2024q2,10004,Legal Services,4
+2024q2,10004,Retail,1
+2024q2,10004,TBD,3
+2024q2,10004,"Technology, Advertising, Media, and Information",2
+2024q2,10005,Legal Services,1
+2024q2,10005,"Technology, Advertising, Media, and Information",1
+2024q2,10006,Financial Services and Insurance,1
+2024q2,10006,"Technology, Advertising, Media, and Information",3
+2024q2,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q2,10007,"Construction, Engineering and Architecture",1
+2024q2,10007,Financial Services and Insurance,1
+2024q2,10007,"Technology, Advertising, Media, and Information",1
+2024q2,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2024q2,10010,"Construction, Engineering and Architecture",1
+2024q2,10010,Financial Services and Insurance,1
+2024q2,10010,Personal Services and Recreation,1
+2024q2,10010,Retail,1
+2024q2,10010,TBD,2
+2024q2,10010,"Technology, Advertising, Media, and Information",6
+2024q2,10011,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q2,10011,Financial Services and Insurance,1
+2024q2,10011,Real Estate (except coworking providers),1
+2024q2,10011,TBD,2
+2024q2,10011,"Technology, Advertising, Media, and Information",1
+2024q2,10012,Real Estate (except coworking providers),1
+2024q2,10012,Retail,1
+2024q2,10012,TBD,1
+2024q2,10012,"Technology, Advertising, Media, and Information",1
+2024q2,10013,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q2,10013,Financial Services and Insurance,1
+2024q2,10013,Real Estate (except coworking providers),1
+2024q2,10013,TBD,1
+2024q2,10013,"Technology, Advertising, Media, and Information",2
+2024q2,10014,Real Estate (except coworking providers),1
+2024q2,10014,Retail,1
+2024q2,10014,"Technology, Advertising, Media, and Information",1
+2024q2,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2024q2,10016,Coworking and Executive Suite Companies,2
+2024q2,10016,Financial Services and Insurance,2
+2024q2,10016,Healthcare,1
+2024q2,10016,Legal Services,3
+2024q2,10016,Real Estate (except coworking providers),1
+2024q2,10016,Retail,4
+2024q2,10016,TBD,1
+2024q2,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2024q2,10017,"Construction, Engineering and Architecture",3
+2024q2,10017,Coworking and Executive Suite Companies,1
+2024q2,10017,Education,1
+2024q2,10017,Financial Services and Insurance,10
+2024q2,10017,Government,1
+2024q2,10017,Legal Services,3
+2024q2,10017,TBD,3
+2024q2,10017,"Technology, Advertising, Media, and Information",2
+2024q2,10017,Transportation,1
+2024q2,10017,Unclassifiable,1
+2024q2,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q2,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q2,10018,"Construction, Engineering and Architecture",1
+2024q2,10018,Financial Services and Insurance,3
+2024q2,10018,Healthcare,1
+2024q2,10018,Retail,5
+2024q2,10018,TBD,4
+2024q2,10018,"Technology, Advertising, Media, and Information",2
+2024q2,10019,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q2,10019,"Construction, Engineering and Architecture",1
+2024q2,10019,Energy & Utilities,1
+2024q2,10019,Financial Services and Insurance,5
+2024q2,10019,Legal Services,2
+2024q2,10019,Retail,1
+2024q2,10019,TBD,1
+2024q2,10019,"Technology, Advertising, Media, and Information",1
+2024q2,10020,Legal Services,1
+2024q2,10020,Real Estate (except coworking providers),1
+2024q2,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q2,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q2,10022,"Construction, Engineering and Architecture",1
+2024q2,10022,Coworking and Executive Suite Companies,1
+2024q2,10022,Financial Services and Insurance,13
+2024q2,10022,Legal Services,4
+2024q2,10022,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q2,10022,Personal Services and Recreation,1
+2024q2,10022,TBD,1
+2024q2,10022,"Technology, Advertising, Media, and Information",2
+2024q2,10023,Financial Services and Insurance,1
+2024q2,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q2,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q2,10036,Financial Services and Insurance,4
+2024q2,10036,Legal Services,3
+2024q2,10036,"Technology, Advertising, Media, and Information",1
+2024q2,10038,"Construction, Engineering and Architecture",1
+2024q2,10038,Financial Services and Insurance,1
+2024q2,10038,Healthcare,1
+2024q2,10055,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q2,10105,Legal Services,1
+2024q2,10110,"Technology, Advertising, Media, and Information",1
+2024q2,10118,Financial Services and Insurance,1
+2024q2,10118,TBD,1
+2024q2,10119,Real Estate (except coworking providers),1
+2024q2,10119,"Technology, Advertising, Media, and Information",1
+2024q2,10121,Personal Services and Recreation,1
+2024q2,10122,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q2,10122,Coworking and Executive Suite Companies,1
+2024q2,10158,Financial Services and Insurance,1
+2024q2,10165,Financial Services and Insurance,1
+2024q2,10165,TBD,2
+2024q2,10166,TBD,1
+2024q2,10167,Financial Services and Insurance,1
+2024q2,10171,Financial Services and Insurance,2
+2024q2,10171,Legal Services,1
+2024q2,10173,Financial Services and Insurance,1
+2024q3,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q3,10001,"Construction, Engineering and Architecture",1
+2024q3,10001,Coworking and Executive Suite Companies,2
+2024q3,10001,Education,2
+2024q3,10001,Financial Services and Insurance,3
+2024q3,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q3,10001,Personal Services and Recreation,1
+2024q3,10001,Real Estate (except coworking providers),1
+2024q3,10001,Retail,2
+2024q3,10001,"Technology, Advertising, Media, and Information",5
+2024q3,10003,Financial Services and Insurance,2
+2024q3,10003,Retail,1
+2024q3,10003,TBD,1
+2024q3,10003,"Technology, Advertising, Media, and Information",4
+2024q3,10004,"Construction, Engineering and Architecture",2
+2024q3,10004,Financial Services and Insurance,1
+2024q3,10004,Healthcare,1
+2024q3,10004,Legal Services,2
+2024q3,10004,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q3,10005,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q3,10005,Financial Services and Insurance,2
+2024q3,10005,Real Estate (except coworking providers),2
+2024q3,10006,Pharmaceuticals,1
+2024q3,10007,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q3,10007,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q3,10007,Government,1
+2024q3,10007,Legal Services,1
+2024q3,10007,"Technology, Advertising, Media, and Information",1
+2024q3,10007,Transportation,1
+2024q3,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q3,10010,Education,1
+2024q3,10010,Financial Services and Insurance,1
+2024q3,10010,Healthcare,1
+2024q3,10010,Legal Services,1
+2024q3,10010,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q3,10010,Retail,2
+2024q3,10010,"Technology, Advertising, Media, and Information",4
+2024q3,10010,Transportation,1
+2024q3,10011,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q3,10011,Financial Services and Insurance,1
+2024q3,10011,Retail,4
+2024q3,10011,"Technology, Advertising, Media, and Information",2
+2024q3,10012,Retail,1
+2024q3,10012,"Technology, Advertising, Media, and Information",1
+2024q3,10013,Retail,2
+2024q3,10013,"Technology, Advertising, Media, and Information",4
+2024q3,10014,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q3,10014,Financial Services and Insurance,1
+2024q3,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q3,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q3,10016,"Construction, Engineering and Architecture",1
+2024q3,10016,Education,1
+2024q3,10016,Financial Services and Insurance,3
+2024q3,10016,Government,1
+2024q3,10016,Legal Services,1
+2024q3,10016,Personal Services and Recreation,1
+2024q3,10016,Real Estate (except coworking providers),1
+2024q3,10016,Retail,1
+2024q3,10016,"Technology, Advertising, Media, and Information",4
+2024q3,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q3,10017,Financial Services and Insurance,12
+2024q3,10017,Government,1
+2024q3,10017,Legal Services,2
+2024q3,10017,Real Estate (except coworking providers),1
+2024q3,10017,Retail,1
+2024q3,10017,TBD,3
+2024q3,10017,"Technology, Advertising, Media, and Information",3
+2024q3,10017,Transportation,1
+2024q3,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q3,10018,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2024q3,10018,Energy & Utilities,1
+2024q3,10018,Financial Services and Insurance,5
+2024q3,10018,Legal Services,1
+2024q3,10018,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q3,10018,Real Estate (except coworking providers),3
+2024q3,10018,Retail,9
+2024q3,10018,TBD,2
+2024q3,10018,"Technology, Advertising, Media, and Information",3
+2024q3,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2024q3,10019,Coworking and Executive Suite Companies,1
+2024q3,10019,Education,1
+2024q3,10019,Financial Services and Insurance,11
+2024q3,10019,Healthcare,1
+2024q3,10019,Legal Services,2
+2024q3,10019,Personal Services and Recreation,1
+2024q3,10019,Real Estate (except coworking providers),1
+2024q3,10019,Retail,1
+2024q3,10019,TBD,2
+2024q3,10019,"Technology, Advertising, Media, and Information",1
+2024q3,10020,Financial Services and Insurance,4
+2024q3,10020,Legal Services,1
+2024q3,10020,Retail,3
+2024q3,10022,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),3
+2024q3,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q3,10022,Coworking and Executive Suite Companies,1
+2024q3,10022,Financial Services and Insurance,12
+2024q3,10022,Healthcare,1
+2024q3,10022,Legal Services,1
+2024q3,10022,Pharmaceuticals,1
+2024q3,10022,Retail,4
+2024q3,10022,TBD,1
+2024q3,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q3,10036,"Construction, Engineering and Architecture",1
+2024q3,10036,Energy & Utilities,1
+2024q3,10036,Financial Services and Insurance,4
+2024q3,10036,Healthcare,1
+2024q3,10036,Legal Services,1
+2024q3,10036,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q3,10036,Real Estate (except coworking providers),1
+2024q3,10036,Retail,1
+2024q3,10036,"Technology, Advertising, Media, and Information",1
+2024q3,10038,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q3,10038,"Construction, Engineering and Architecture",1
+2024q3,10080,Financial Services and Insurance,1
+2024q3,10105,Coworking and Executive Suite Companies,1
+2024q3,10105,Financial Services and Insurance,1
+2024q3,10105,Real Estate (except coworking providers),1
+2024q3,10107,Personal Services and Recreation,1
+2024q3,10107,TBD,1
+2024q3,10112,Legal Services,1
+2024q3,10112,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q3,10118,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q3,10119,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q3,10119,Legal Services,1
+2024q3,10119,"Technology, Advertising, Media, and Information",1
+2024q3,10122,"Construction, Engineering and Architecture",1
+2024q3,10153,Financial Services and Insurance,2
+2024q3,10154,Financial Services and Insurance,1
+2024q3,10165,Financial Services and Insurance,1
+2024q3,10166,Real Estate (except coworking providers),1
+2024q3,10167,Financial Services and Insurance,1
+2024q3,10170,Financial Services and Insurance,1
+2024q3,10170,Real Estate (except coworking providers),1
+2024q3,10171,Financial Services and Insurance,1
+2024q3,10176,Real Estate (except coworking providers),1
+2024q3,10178,Financial Services and Insurance,1
+2024q3,10280,"Technology, Advertising, Media, and Information",1
+2024q4,10001,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q4,10001,Coworking and Executive Suite Companies,1
+2024q4,10001,Financial Services and Insurance,2
+2024q4,10001,Healthcare,2
+2024q4,10001,Legal Services,2
+2024q4,10001,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q4,10001,Retail,4
+2024q4,10001,"Technology, Advertising, Media, and Information",5
+2024q4,10001,Transportation,1
+2024q4,10001,Unclassifiable,9
+2024q4,10003,Coworking and Executive Suite Companies,1
+2024q4,10003,Retail,2
+2024q4,10003,"Technology, Advertising, Media, and Information",4
+2024q4,10003,Unclassifiable,1
+2024q4,10004,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q4,10004,Government,1
+2024q4,10004,"Technology, Advertising, Media, and Information",1
+2024q4,10005,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q4,10005,"Construction, Engineering and Architecture",1
+2024q4,10005,Legal Services,3
+2024q4,10005,Unclassifiable,5
+2024q4,10006,"Technology, Advertising, Media, and Information",2
+2024q4,10006,Unclassifiable,5
+2024q4,10007,Legal Services,1
+2024q4,10007,"Technology, Advertising, Media, and Information",1
+2024q4,10010,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q4,10010,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q4,10010,Education,1
+2024q4,10010,Financial Services and Insurance,1
+2024q4,10010,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q4,10010,Real Estate (except coworking providers),2
+2024q4,10010,Retail,2
+2024q4,10010,TBD,1
+2024q4,10010,"Technology, Advertising, Media, and Information",2
+2024q4,10010,Unclassifiable,5
+2024q4,10011,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q4,10011,Financial Services and Insurance,2
+2024q4,10011,Healthcare,1
+2024q4,10011,Retail,1
+2024q4,10011,TBD,2
+2024q4,10011,"Technology, Advertising, Media, and Information",2
+2024q4,10011,Unclassifiable,3
+2024q4,10012,Financial Services and Insurance,1
+2024q4,10012,Real Estate (except coworking providers),1
+2024q4,10012,Retail,1
+2024q4,10012,"Technology, Advertising, Media, and Information",1
+2024q4,10012,Unclassifiable,4
+2024q4,10013,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q4,10013,Retail,2
+2024q4,10013,"Technology, Advertising, Media, and Information",2
+2024q4,10013,Unclassifiable,3
+2024q4,10014,Energy & Utilities,1
+2024q4,10014,Retail,1
+2024q4,10014,Unclassifiable,2
+2024q4,10016,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2024q4,10016,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q4,10016,Financial Services and Insurance,4
+2024q4,10016,Legal Services,1
+2024q4,10016,"Technology, Advertising, Media, and Information",2
+2024q4,10016,Unclassifiable,3
+2024q4,10017,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2024q4,10017,Education,1
+2024q4,10017,Financial Services and Insurance,7
+2024q4,10017,Government,4
+2024q4,10017,Healthcare,1
+2024q4,10017,Legal Services,2
+2024q4,10017,TBD,1
+2024q4,10017,"Technology, Advertising, Media, and Information",2
+2024q4,10017,Unclassifiable,8
+2024q4,10018,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),2
+2024q4,10018,"Construction, Engineering and Architecture",1
+2024q4,10018,Education,1
+2024q4,10018,Financial Services and Insurance,1
+2024q4,10018,Legal Services,1
+2024q4,10018,Retail,6
+2024q4,10018,"Technology, Advertising, Media, and Information",4
+2024q4,10018,Unclassifiable,14
+2024q4,10019,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",3
+2024q4,10019,"Construction, Engineering and Architecture",1
+2024q4,10019,Financial Services and Insurance,5
+2024q4,10019,Legal Services,3
+2024q4,10019,Retail,1
+2024q4,10019,"Technology, Advertising, Media, and Information",2
+2024q4,10019,Unclassifiable,4
+2024q4,10020,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q4,10020,Financial Services and Insurance,2
+2024q4,10020,Unclassifiable,1
+2024q4,10022,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",2
+2024q4,10022,Coworking and Executive Suite Companies,1
+2024q4,10022,Financial Services and Insurance,11
+2024q4,10022,Government,1
+2024q4,10022,Legal Services,2
+2024q4,10022,Personal Services and Recreation,1
+2024q4,10022,Retail,1
+2024q4,10022,TBD,2
+2024q4,10022,"Technology, Advertising, Media, and Information",1
+2024q4,10022,Unclassifiable,12
+2024q4,10036,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q4,10036,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",4
+2024q4,10036,Financial Services and Insurance,2
+2024q4,10036,Legal Services,1
+2024q4,10036,"Manufacturing (except Pharmaceutical, Retail, and Computer Tech)",1
+2024q4,10036,TBD,1
+2024q4,10036,Unclassifiable,6
+2024q4,10038,Unclassifiable,2
+2024q4,10041,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q4,10103,Financial Services and Insurance,1
+2024q4,10104,Financial Services and Insurance,2
+2024q4,10104,Legal Services,1
+2024q4,10111,Real Estate (except coworking providers),1
+2024q4,10112,Legal Services,1
+2024q4,10118,"Construction, Engineering and Architecture",1
+2024q4,10118,Legal Services,1
+2024q4,10118,TBD,1
+2024q4,10118,Unclassifiable,1
+2024q4,10119,Pharmaceuticals,1
+2024q4,10119,Transportation,1
+2024q4,10121,Unclassifiable,1
+2024q4,10152,Financial Services and Insurance,2
+2024q4,10153,Financial Services and Insurance,1
+2024q4,10166,Financial Services and Insurance,1
+2024q4,10166,Legal Services,1
+2024q4,10167,Financial Services and Insurance,1
+2024q4,10169,"Technology, Advertising, Media, and Information",1
+2024q4,10170,Associations and Non-profit Organizations (except Education and Non-profit Hospitals),1
+2024q4,10170,"Business, Professional, and Consulting Services (except Financial and Legal) - Including Accounting",1
+2024q4,10171,Financial Services and Insurance,1
+2024q4,10176,Real Estate (except coworking providers),1
+2024q4,10176,"Technology, Advertising, Media, and Information",1
+2024q4,10176,Unclassifiable,1
+2024q4,10280,Unclassifiable,1
